@@ -1,11 +1,11 @@
-# CurdQuest — v0.11.0
+# CurdQuest — v0.13.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
 ## Updaten op GitHub Pages
 1. Maak voor de zekerheid via Profiel → Back-up downloaden een back-up van je proefgegevens.
 2. Pak de ZIP uit.
-3. Upload de **inhoud** van de uitgepakte map naar de hoofdmap van de bestaande repository. Overschrijf de bestanden met dezelfde naam. Upload ook alle nieuwe bestanden in `assets/cheeses/`, `data/photos.js` en beide fotodocumenten.
+3. Upload de **inhoud** van de uitgepakte map naar de hoofdmap van de bestaande repository. Overschrijf de bestanden met dezelfde naam. Upload ook alle nieuwe scripts en documentatie.
 4. Commit de updates op de main-branch. GitHub Pages publiceert dezelfde website opnieuw.
 5. Vernieuw de pagina (Ctrl+F5 op Windows).
 
@@ -22,7 +22,9 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - js/config.js: naam, slogan, versie en stabiele lokale opslagsleutel
 - data/cheeses.js: 327 catalogusrecords met 100 Nederlandse en 227 internationale kazen/varianten
 - data/photos.js: fotobestanden en licenties
-- js/storage.js: lokale opslag
+- js/storage.js: lokale opslag met transactionele opslag voor beoordelingen en back-ups
+- js/review-photos.js en js/review-photo-ui.js: lokale fotovalidatie, verkleining, galerij en fotokeuze
+- js/blind-tasting.js en js/blind-ui.js: gegevensmodel, voorbereiding, proeven, onthulling en optionele proefdagboekoverdracht
 - js/app.js: schermen, beoordelingen, paspoort, verlanglijst, back-up
 - js/missions.js: tien ontdekkingsmissies, voortgang op basis van unieke kazen en missie-suggesties
 - js/taste-profile.js: lokaal berekend smaakprofiel en gepersonaliseerde aanbevelingen
@@ -43,6 +45,22 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.13.0
+Blindproeverijen zijn bereikbaar via Home en Proeven. Eén organisator selecteert 2–12 verschillende kazen uit de catalogus (inclusief eigen kazen) en kiest vaste of willekeurige volgorde. De app toont een geheime voorbereidingslijst met lettercodes A–L. De organisator legt de bijbehorende kazen klaar en start de proeverij. Daarna toont de app alleen de lettercode van het volgende monster en de voortgang, geen kaasnaam, foto of herkomst. De proever geeft per kaas een score tussen 0,5 en 5 sterren, optionele proefnotities en een optionele gok. Elke opgeslagen score blijft bewaard en de sessie kan worden hervat. Na de laatste score kiest de proever zelf wanneer de namen worden onthuld; de ranglijst toont de hoogste score eerst, met gedeelde favorieten bij gelijke scores.
+
+De gebruiker kan per kaas of alle resterende scores expliciet als normale beoordeling in het proefdagboek bewaren; dan tellen ze volgens de bestaande regels mee voor het paspoort, XP, missies, statistieken en collecties. De app onthoudt per proefcode de gekoppelde beoordeling-ID en voorkomt dubbel overzetten. Een eerder toegevoegde en daarna verwijderde beoordeling wordt niet automatisch opnieuw aangemaakt. Verwijderen van de blindproeverij verwijdert geen eerder overgezette proefmomenten.
+
+Maximaal 30 lokale sessies. Een sessie is bedoeld voor één proever met een organisator; voor meerdere proevers start je afzonderlijke sessies. Dit is een visuele onthulling, geen beveiligde geheimhoudingsfunctie: de organisator moet het toestel en de fysieke kaasmonsters zelf voorbereiden. De informatie blijft in de browser (ook verborgen namen zijn technisch in lokale opslag aanwezig). De optionele nieuwe `blindSessions`-lijst wordt mee geëxporteerd in de bestaande back-up. Oude back-ups zonder deze lijst blijven geldig. Geen online gebruikers, server, of kosten voor opslag.
+
+Alle functies van v0.12.0 zijn inbegrepen. De oorspronkelijke catalogus, catalogusfoto’s en kaartgegevens blijven ongewijzigd.
+
+## Versie 0.12.0
+Je kunt per proefmoment maximaal drie persoonlijke foto’s toevoegen, ook bij bestaande beoordelingen. Kies foto’s uit je toestel, bekijk de verkleinde previews, verwijder ongewenste foto’s en sla de beoordeling op. Op mobiele apparaten kan de bestandskiezer afhankelijk van browser en toestel ook de camera aanbieden. De originele catalogusfoto wordt niet vervangen: persoonlijke foto’s verschijnen bij Mijn proefmomenten en onder Mijn foto’s op de kaasdetailpagina. Een foto kan vanuit de galerij worden gedownload. Verwijder een foto door de beoordeling te bewerken; verwijderen van het volledige proefmoment verwijdert ook zijn foto’s.
+
+Foto’s worden lokaal in de browser gedecodeerd, verkleind tot maximaal 960 pixels langs de langste zijde en opnieuw als JPEG opgeslagen. De oorspronkelijke bestandsmetadata wordt niet mee overgenomen; EXIF-oriëntatie en compatibiliteit hangen af van de browserdecoder. Invoerbestanden mogen maximaal 25 MB zijn. HEIC of andere niet door de browser ondersteunde formaten kunnen worden geweigerd. De verkleinde JPEG-data wordt opgeslagen in de bestaande beoordeling als optioneel veld `photos`; oudere beoordelingen hebben dit veld niet en blijven geldig. Maximaal 120.000 tekens per verkleinde foto en 1.800.000 tekens totale data-URL-fotoruimte (ongeveer 1,35 MB JPEG-data; de werkelijke browseropslag kan verschillen). Afhankelijk van compressie passen meer of minder foto’s. Dit is een tijdelijke limiet om binnen de beperkte localStorage te blijven. Bij volle of geblokkeerde browseropslag blijven de vorige opgeslagen gegevens behouden en wordt de invoer niet gesloten; een beoordeling kan dan niet worden opgeslagen totdat opslag weer beschikbaar is.
+
+Foto’s worden meegenomen in de bestaande JSON-back-up, die privégegevens bevat en bij voorkeur privé bewaart. De oude back-upindeling blijft geldig; bij import worden formaat, maximumaantal en opslaglimiet gecontroleerd. De app verstuurt geen foto’s naar een server. Er is geen betaalde opslagdienst. De bestaande 327 kaas-ID’s, 248 catalogusfoto’s en 625 regio’s zijn ongewijzigd.
 
 ## Versie 0.11.0
 Nieuwe Kaasencyclopedie op Home en Ontdekken. Alle 327 cataloguskazen hebben een fiche; er zijn zoekfilters voor land, kaastype en diepgang, uitleg per kaastype en een woordenlijst. De detailpagina bevat een nieuw gedeelte met kaasinformatie, bronverwijzingen en vergelijkbare kazen. De knop Kaas beoordelen en de verlanglijstknop staan nu vóór de uitgebreide encyclopedische informatie, zodat ze snel bereikbaar blijven.
