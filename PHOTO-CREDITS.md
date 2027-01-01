@@ -1,6 +1,6 @@
 # Fotovermeldingen
 
-CurdQuest bevat 246 foto’s van de 327 catalogusrecords. De foto’s zijn lokaal opgeslagen. De onderstaande gegevens gelden uitsluitend voor de vermelde foto’s. Open Food Facts-productfoto’s tonen verpakkingen; de fotolicentie verleent geen merk- of afzonderlijke rechten op verpakkingsontwerpen. Bij algemene kaassoorten is een voorbeeldproduct of smaakvariant als zodanig gemarkeerd.
+CurdQuest bevat 247 foto’s van de 327 catalogusrecords. De foto’s zijn lokaal opgeslagen. De onderstaande gegevens gelden uitsluitend voor de vermelde foto’s. Open Food Facts-productfoto’s tonen verpakkingen; de fotolicentie verleent geen merk- of afzonderlijke rechten op verpakkingsontwerpen. Bij algemene kaassoorten is een voorbeeldproduct of smaakvariant als zodanig gemarkeerd.
 
 De beelden zijn verkleind en omgezet naar WebP. Bron, maker, licentie en eventuele wijziging zijn ook in de app zichtbaar.
 
@@ -1473,6 +1473,15 @@ Later versions were uploaded by Iain at en.wikipedia.
 - Licentie: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Cheese_limburger_edit.jpg)
 - Wijziging: Verkleind en geconverteerd naar WebP
+
+## Bergader Edelpilz (de-bergader-edelpilz)
+- Bestand: `assets/cheeses/de-bergader-edelpilz.webp`
+- Titel: Bergader Edelpilz
+- Maker: kiliweb (Open Food Facts)
+- Licentie: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Origineel en volledige informatie (Open Food Facts)](https://world.openfoodfacts.org/product/4006402100832)
+- Wijziging: Door Open Food Facts uitgesneden tot productfoto en verkleind; geconverteerd naar WebP
+- Toelichting: Bergader Edelpilz in de rode verpakking.
 
 ## Passendale (be-passendale)
 - Bestand: `assets/cheeses/be-passendale.webp`

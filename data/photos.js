@@ -1852,6 +1852,18 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "de-bergader-edelpilz": {
+    "path": "assets/cheeses/de-bergader-edelpilz.webp",
+    "title": "Bergader Edelpilz",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/4006402100832",
+    "modified": "Door Open Food Facts uitgesneden tot productfoto en verkleind; geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "product",
+    "note": "Bergader Edelpilz in de rode verpakking."
+  },
   "be-passendale": {
     "path": "assets/cheeses/be-passendale.webp",
     "title": "Passendale classic",

@@ -1,20 +1,17 @@
-# Fotostatus CurdQuest v0.7.0
+# Fotostatus CurdQuest v0.8.0
 
-- 327 catalogusrecords; 246 met foto (75%); 81 zonder foto.
-- Nederland: 32/100 met foto. Internationaal: 214/227 met foto.
-- 4 nieuwe foto’s ten opzichte van v0.6.0.
+- 327 catalogusrecords; 247 met foto (76%); 80 zonder foto.
+- Nederland: 32/100 met foto. Internationaal: 215/227 met foto.
+- 1 nieuwe foto ten opzichte van v0.7.0.
 - 58 ontbrekende foto’s zijn specifieke Hooidammer- of Henri Willig-varianten.
 
-Voor de nieuwe zoekronde zijn Wikimedia Commons, Openverse, Flickr en Open Food Facts geraadpleegd. Niet alle bronnen konden worden bereikt; specifieke productnamen of hergebruikrechten waren vaak niet bevestigd. Geen alternatieve kaas als exacte merk- of rijpingsvariant gebruikt. Een voorbeeld van een brede kaassoort kan een verpakking of herkenbare smaakvariant tonen; dit is gemarkeerd als voorbeeldproduct en in de toelichting gespecificeerd.
+Voor de nieuwe zoekronde zijn Wikimedia Commons en Open Food Facts geraadpleegd. Niet alle bronnen konden worden bereikt; specifieke productnamen of hergebruikrechten waren vaak niet bevestigd. Geen alternatieve kaas als exacte merk- of rijpingsvariant gebruikt. Een voorbeeld van een brede kaassoort kan een verpakking of herkenbare smaakvariant tonen; dit is gemarkeerd als voorbeeldproduct en in de toelichting gespecificeerd.
 
 Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebruik, eventuele bewerking (WebP, schalen) en verspreiding in app en webversie. De oorspronkelijke producentverwijzingen zijn niet zelf een vrijgave van rechten.
 
-## Nieuw in v0.7.0
+## Nieuw in v0.8.0
 
-- Vlaskaas — [foto](https://world.openfoodfacts.org/product/5400141297553)
-- Bastiaansen geitenbrie — [foto](https://world.openfoodfacts.org/product/8714565008037)
-- Passendale — [foto](https://world.openfoodfacts.org/product/5410942104158)
-- Cahill’s Irish Porter Cheddar — [foto](https://www.flickr.com/photos/67975030@N00/6782033628)
+- Bergader Edelpilz — [foto](https://world.openfoodfacts.org/product/4006402100832)
 
 ## Ontbrekende foto’s
 
@@ -94,7 +91,6 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Single Gloucester | Verenigd Koninkrijk | `gb-single-gloucester` | [Bron](https://www.cheese.com/by_country/) |
 | Crowdie | Verenigd Koninkrijk | `gb-crowdie` | [Bron](https://www.cheese.com/by_country/) |
 | Caboc | Verenigd Koninkrijk | `gb-caboc` | [Bron](https://www.cheese.com/by_country/) |
-| Bergader Edelpilz | Duitsland | `de-bergader-edelpilz` | [Bron](https://www.cheese.com/by_country/) |
 | Maredsous | België | `be-maredsous` | [Bron](https://www.cheese.com/by_country/) |
 | Père Joseph | België | `be-pere-joseph` | [Bron](https://www.cheese.com/by_country/) |
 | Samsø | Denemarken | `dk-sams` | [Bron](https://www.cheese.com/by_country/) |
@@ -286,6 +282,7 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Quark | Duitsland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Skimmed_milk_quark_on_spoon.jpg) |
 | Butterkäse | Duitsland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:DeutschButterk%C3%A4se.jpg) |
 | Cambozola | Duitsland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Cambozola_cheese.jpg) |
+| Bergader Edelpilz | Duitsland | Productfoto | [Origineel](https://world.openfoodfacts.org/product/4006402100832) |
 | Limburger | Duitsland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Cheese_limburger_edit.jpg) |
 | Passendale | België | Voorbeeldproduct | [Origineel](https://world.openfoodfacts.org/product/5410942104158) |
 | Brusselse kaas | België | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Brusselse_kaas.JPG) |

@@ -1,4 +1,4 @@
-# CurdQuest — v0.7.0
+# CurdQuest — v0.8.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
@@ -27,6 +27,7 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - js/missions.js: tien ontdekkingsmissies, voortgang op basis van unieke kazen en missie-suggesties
 - js/taste-profile.js: lokaal berekend smaakprofiel en gepersonaliseerde aanbevelingen
 - js/progression.js: XP, twaalf niveaus, 22 onderscheidingen en afgeleide voortgang
+- js/routes.js: acht proefroutes en twaalf streekcollecties met vaste catalogus-ID’s
 - data/world-map.js: vereenvoudigde offline wereldkaart
 - js/world-map.js: interactie, zoom, voortgang en landselectie
 - MAP-CREDITS.md: bron en licentie van de kaart
@@ -34,6 +35,13 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.8.0
+Acht virtuele kaasroutes en twaalf streekcollecties, bereikbaar via Home en het kaaspaspoort. Elke route heeft een vaste selectie kazen en een lijst proefstops met foto, regio en proefstatus. Je kiest zelf de volgorde; de suggestie voor de volgende proefstop verwijst naar de eerstvolgende niet beoordeelde kaas. Filter op type collectie en voortgang. Voltooi een selectie om een kaasstempel te verdienen. Een kaas kan in verschillende collecties meetellen, maar slechts eenmaal per collectie. Alle stempels zijn afgeleid van de actuele beoordelingen; bij verwijdering kan een stempel verloren gaan. Het bestaande XP-systeem en de oorspronkelijke badges zijn ongewijzigd.
+
+De proefroutes zijn virtuele ontdekkingstochten, geen fysieke reisroutes of routeplanner. Geen accounts, externe kaartservice, nieuwe opslagvelden of betaalde dienst.
+
+Eén extra productfoto: Bergader Edelpilz. 247 van de 327 kazen hebben nu een foto; 80 ontbreken nog. Bron en licentie zijn in de app en PHOTO-CREDITS.md opgenomen. PHOTO-STATUS.md vermeldt de resterende fotowensen.
 
 ## Versie 0.7.0
 Een persoonlijk avonturenniveau op Home en in het kaaspaspoort, met twaalf niveaus van Beginnende proever tot Kaaslegende, voortgangsbalk, XP-uitleg en feedback bij opslaan van een beoordeling. 22 onderscheidingen (16 nieuw), elk met doel en voortgang; filter op alle, behaald of te behalen.
