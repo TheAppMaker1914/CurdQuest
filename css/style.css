@@ -119,3 +119,28 @@
 .mission-filter strong{font-size:14px}
 .mission-filter p{font-size:12px;margin:4px 0 0;color:var(--muted)}
 @media(max-width:600px){.mission-grid{grid-template-columns:1fr}.mission-filter{flex-wrap:wrap}.mission-filter .btn{margin-left:auto}}
+
+/* Zelflerend, lokaal smaakprofiel */
+.taste-profile{display:flex;flex-direction:column;gap:14px}
+.taste-intro{display:flex;align-items:center;gap:13px}
+.taste-emblem{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:14px;background:#ffe8a5;font-size:30px}
+.taste-intro h3{margin:0 0 4px;font-size:19px}
+.taste-intro p,.taste-profile>p{margin:0;line-height:1.5;font-size:13px}
+.taste-axes{display:grid;gap:13px}
+.taste-axis{display:grid;grid-template-columns:85px minmax(0,1fr) 53px;align-items:center;gap:10px;font-size:13px}
+.taste-axis strong{text-align:right;font-size:12px;color:#245a39;font-variant-numeric:tabular-nums}
+.taste-track{height:9px;border-radius:20px;overflow:hidden;background:#e6e9df}
+.taste-track>span{display:block;height:100%;border-radius:20px;background:#397951}
+.taste-empty{background:#f5f2e7;border:1px solid #e8e1cd;border-radius:12px;padding:13px}
+.taste-empty p{margin:0 0 10px;font-size:13px;line-height:1.5;color:var(--muted)}
+.taste-subtitle{margin:2px 0 0;font-size:15px}
+.taste-prefs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.taste-pref{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px;padding:11px;border:1px solid #dfe7d9;background:#f1f5ed;border-radius:10px;overflow-wrap:anywhere;font-size:13px}
+.taste-pref strong{white-space:nowrap;color:#8c650e;font-size:13px}
+.taste-pref small{grid-column:1/-1;color:var(--muted);font-size:11px}
+.taste-profile .taste-footnote{font-size:11px;color:var(--muted);border-top:1px solid #e4e6d9;padding-top:10px}
+.recommend-context{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.recommend-context p{margin:0;font-size:13px}
+.recommend-reason{font-size:11px;line-height:1.45;color:#326344;background:#edf3e7;padding:7px 8px;border-radius:7px;margin:6px 0}
+#taste-profile{scroll-margin-top:85px}
+@media(max-width:420px){.taste-axis{grid-template-columns:78px minmax(0,1fr) 47px;gap:7px}.taste-pref{grid-template-columns:1fr}.taste-pref strong{grid-row:2}.taste-pref small{grid-row:3}.recommend-context{align-items:flex-start}}

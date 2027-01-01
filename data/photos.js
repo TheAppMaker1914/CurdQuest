@@ -71,6 +71,18 @@ const CHEESE_PHOTOS = {
     "sourceType": "Wikimedia Commons",
     "note": "De nagelkaas ligt vooraan; achteraan ligt boerenkaas."
   },
+  "nl-geit": {
+    "path": "assets/cheeses/nl-geit.webp",
+    "title": "Fenegriek geitenkaas 2024.jpg",
+    "author": "JopkeB",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Fenegriek_geitenkaas_2024.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "kind": "example",
+    "note": "Voorbeeld: Nederlandse geitenkaas met fenegriek."
+  },
   "fr-brie": {
     "path": "assets/cheeses/fr-brie.webp",
     "title": "Brie_01.jpg",
@@ -357,6 +369,16 @@ const CHEESE_PHOTOS = {
     "sourceType": "Open Food Facts",
     "kind": "example"
   },
+  "nl-graskaas": {
+    "path": "assets/cheeses/nl-graskaas.webp",
+    "title": "Winterswijk (NL), Wochenmarkt -- 2024 -- 4337.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Winterswijk_(NL),_Wochenmarkt_--_2024_--_4337.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
   "nl-noord-hollandse-gouda": {
     "path": "assets/cheeses/nl-noord-hollandse-gouda.webp",
     "title": "Noord-Hollandse Goudaa 48+ Overjarig",
@@ -431,6 +453,18 @@ const CHEESE_PHOTOS = {
     "source": "https://commons.wikimedia.org/wiki/File:Whole_rounds_of_Old_Amsterdam.jpg",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
+  },
+  "nl-hollandse-schapenkaas": {
+    "path": "assets/cheeses/nl-hollandse-schapenkaas.webp",
+    "title": "Hooidammer biologische schapenkaas.JPG",
+    "author": "Queeste",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hooidammer_biologische_schapenkaas.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "kind": "example",
+    "note": "Voorbeeld: biologische Nederlandse schapenkaas van Hooidammer; rijping niet bevestigd."
   },
   "nl-beemster-jong-belegen-48": {
     "path": "assets/cheeses/nl-beemster-jong-belegen-48.webp",
@@ -981,6 +1015,17 @@ const CHEESE_PHOTOS = {
     "source": "https://commons.wikimedia.org/wiki/File:Provolone_watermelon_shape.jpg",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
+  },
+  "it-caciocavallo-silano": {
+    "path": "assets/cheeses/it-caciocavallo-silano.webp",
+    "title": "Caciocavallo silano dop",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/2315028003185",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
   },
   "it-scamorza": {
     "path": "assets/cheeses/it-scamorza.webp",
@@ -1607,6 +1652,18 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "gb-white-stilton": {
+    "path": "assets/cheeses/gb-white-stilton.webp",
+    "title": "StiltonC.JPG",
+    "author": "AchilleT",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:StiltonC.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "kind": "example",
+    "note": "Voorbeeld: White Stilton met cranberry; dit is een fruitvariant."
+  },
   "ch-sbrinz": {
     "path": "assets/cheeses/ch-sbrinz.webp",
     "title": "SbrinzAOC.jpg",
@@ -1677,6 +1734,39 @@ const CHEESE_PHOTOS = {
     "source": "https://commons.wikimedia.org/wiki/File:Hobelkaese_8364.jpg",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
+  },
+  "ch-schabziger": {
+    "path": "assets/cheeses/ch-schabziger.webp",
+    "title": "Zürich und Schabziger 004.jpg",
+    "author": "Oliver s.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_und_Schabziger_004.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Schabziger met rasp."
+  },
+  "ch-tilsiter": {
+    "path": "assets/cheeses/ch-tilsiter.webp",
+    "title": "Tilsiter CH 1.JPG",
+    "author": "Schofför",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tilsiter_CH_1.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: groene en rode Zwitserse Tilsiter."
+  },
+  "de-allgauer-emmentaler": {
+    "path": "assets/cheeses/de-allgauer-emmentaler.webp",
+    "title": "Käse auf dem Viktualienmarkt München 01.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%A4se_auf_dem_Viktualienmarkt_M%C3%BCnchen_01.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Allgäuer Emmentaler op de markt in München; de naam is zichtbaar op het bordje."
   },
   "de-handkase": {
     "path": "assets/cheeses/de-handkase.webp",
@@ -2180,6 +2270,17 @@ const CHEESE_PHOTOS = {
     "source": "https://commons.wikimedia.org/wiki/File:Telemea.jpg",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
+  },
+  "ro-cascaval": {
+    "path": "assets/cheeses/ro-cascaval.webp",
+    "title": "Penteleu.jpg",
+    "author": "Glavior",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Penteleu.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: Roemeense Cașcaval uit Penteleu."
   },
   "tr-beyaz-peynir": {
     "path": "assets/cheeses/tr-beyaz-peynir.webp",

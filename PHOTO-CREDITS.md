@@ -1,6 +1,6 @@
 # Fotovermeldingen
 
-CurdQuest bevat 233 foto’s van de 327 catalogusrecords. De foto’s zijn lokaal opgeslagen. De onderstaande gegevens gelden uitsluitend voor de vermelde foto’s. Open Food Facts-productfoto’s tonen verpakkingen; de fotolicentie verleent geen merk- of afzonderlijke rechten op verpakkingsontwerpen. Bij algemene kaassoorten is een verpakt voorbeeldproduct als zodanig gemarkeerd.
+CurdQuest bevat 242 foto’s van de 327 catalogusrecords. De foto’s zijn lokaal opgeslagen. De onderstaande gegevens gelden uitsluitend voor de vermelde foto’s. Open Food Facts-productfoto’s tonen verpakkingen; de fotolicentie verleent geen merk- of afzonderlijke rechten op verpakkingsontwerpen. Bij algemene kaassoorten is een voorbeeldproduct of smaakvariant als zodanig gemarkeerd.
 
 De beelden zijn verkleind en omgezet naar WebP. Bron, maker, licentie en eventuele wijziging zijn ook in de app zichtbaar.
 
@@ -61,6 +61,15 @@ De beelden zijn verkleind en omgezet naar WebP. Bron, maker, licentie en eventue
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Belegen_nagelkaas_en_belegen_boerenkaas.jpg)
 - Wijziging: Verkleind en geconverteerd naar WebP
 - Toelichting: De nagelkaas ligt vooraan; achteraan ligt boerenkaas.
+
+## Hollandse geitenkaas (nl-geit)
+- Bestand: `assets/cheeses/nl-geit.webp`
+- Titel: Fenegriek geitenkaas 2024.jpg
+- Maker: JopkeB
+- Licentie: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Fenegriek_geitenkaas_2024.jpg)
+- Wijziging: Verkleind en geconverteerd naar WebP
+- Toelichting: Voorbeeld: Nederlandse geitenkaas met fenegriek.
 
 ## Brie de Meaux (fr-brie)
 - Bestand: `assets/cheeses/fr-brie.webp`
@@ -287,6 +296,14 @@ derivative work: Zlerman (talk)
 - [Origineel en volledige informatie (Open Food Facts)](https://world.openfoodfacts.org/product/4068428048246)
 - Wijziging: Verkleind en geconverteerd naar WebP
 
+## Graskaas (nl-graskaas)
+- Bestand: `assets/cheeses/nl-graskaas.webp`
+- Titel: Winterswijk (NL), Wochenmarkt -- 2024 -- 4337.jpg
+- Maker: Dietmar Rabich
+- Licentie: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Winterswijk_(NL),_Wochenmarkt_--_2024_--_4337.jpg)
+- Wijziging: Verkleind en geconverteerd naar WebP
+
 ## Noord-Hollandse Gouda (nl-noord-hollandse-gouda)
 - Bestand: `assets/cheeses/nl-noord-hollandse-gouda.webp`
 - Titel: Noord-Hollandse Goudaa 48+ Overjarig
@@ -342,6 +359,15 @@ derivative work: Zlerman (talk)
 - Licentie: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Whole_rounds_of_Old_Amsterdam.jpg)
 - Wijziging: Verkleind en geconverteerd naar WebP
+
+## Hollandse schapenkaas (nl-hollandse-schapenkaas)
+- Bestand: `assets/cheeses/nl-hollandse-schapenkaas.webp`
+- Titel: Hooidammer biologische schapenkaas.JPG
+- Maker: Queeste
+- Licentie: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Hooidammer_biologische_schapenkaas.JPG)
+- Wijziging: Verkleind en geconverteerd naar WebP
+- Toelichting: Voorbeeld: biologische Nederlandse schapenkaas van Hooidammer; rijping niet bevestigd.
 
 ## Beemster Jong Belegen 48+ (nl-beemster-jong-belegen-48)
 - Bestand: `assets/cheeses/nl-beemster-jong-belegen-48.webp`
@@ -779,6 +805,14 @@ Original uploader was RobinL at fr.wikipedia
 - Maker: like the grand canyon
 - Licentie: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Provolone_watermelon_shape.jpg)
+- Wijziging: Verkleind en geconverteerd naar WebP
+
+## Caciocavallo Silano (it-caciocavallo-silano)
+- Bestand: `assets/cheeses/it-caciocavallo-silano.webp`
+- Titel: Caciocavallo silano dop
+- Maker: kiliweb (Open Food Facts)
+- Licentie: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Origineel en volledige informatie (Open Food Facts)](https://world.openfoodfacts.org/product/2315028003185)
 - Wijziging: Verkleind en geconverteerd naar WebP
 
 ## Scamorza (it-scamorza)
@@ -1281,6 +1315,15 @@ Later versions were uploaded by Iain at en.wikipedia.
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Dorset_Blue_Vinney_cheese.jpg)
 - Wijziging: Verkleind en geconverteerd naar WebP
 
+## White Stilton (gb-white-stilton)
+- Bestand: `assets/cheeses/gb-white-stilton.webp`
+- Titel: StiltonC.JPG
+- Maker: AchilleT
+- Licentie: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:StiltonC.JPG)
+- Wijziging: Verkleind en geconverteerd naar WebP
+- Toelichting: Voorbeeld: White Stilton met cranberry; dit is een fruitvariant.
+
 ## Sbrinz (ch-sbrinz)
 - Bestand: `assets/cheeses/ch-sbrinz.webp`
 - Titel: SbrinzAOC.jpg
@@ -1337,6 +1380,33 @@ Later versions were uploaded by Iain at en.wikipedia.
 - Licentie: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Hobelkaese_8364.jpg)
 - Wijziging: Verkleind en geconverteerd naar WebP
+
+## Schabziger (ch-schabziger)
+- Bestand: `assets/cheeses/ch-schabziger.webp`
+- Titel: Zürich und Schabziger 004.jpg
+- Maker: Oliver s.
+- Licentie: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_und_Schabziger_004.jpg)
+- Wijziging: Verkleind en geconverteerd naar WebP
+- Toelichting: Schabziger met rasp.
+
+## Tilsiter (ch-tilsiter)
+- Bestand: `assets/cheeses/ch-tilsiter.webp`
+- Titel: Tilsiter CH 1.JPG
+- Maker: Schofför
+- Licentie: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Tilsiter_CH_1.JPG)
+- Wijziging: Verkleind en geconverteerd naar WebP
+- Toelichting: Voorbeeld: groene en rode Zwitserse Tilsiter.
+
+## Allgäuer Emmentaler (de-allgauer-emmentaler)
+- Bestand: `assets/cheeses/de-allgauer-emmentaler.webp`
+- Titel: Käse auf dem Viktualienmarkt München 01.jpg
+- Maker: Kritzolina
+- Licentie: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:K%C3%A4se_auf_dem_Viktualienmarkt_M%C3%BCnchen_01.jpg)
+- Wijziging: Verkleind en geconverteerd naar WebP
+- Toelichting: Allgäuer Emmentaler op de markt in München; de naam is zichtbaar op het bordje.
 
 ## Handkäse (de-handkase)
 - Bestand: `assets/cheeses/de-handkase.webp`
@@ -1740,6 +1810,15 @@ Later versions were uploaded by Iain at en.wikipedia.
 - Licentie: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Telemea.jpg)
 - Wijziging: Verkleind en geconverteerd naar WebP
+
+## Cașcaval (ro-cascaval)
+- Bestand: `assets/cheeses/ro-cascaval.webp`
+- Titel: Penteleu.jpg
+- Maker: Glavior
+- Licentie: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Penteleu.jpg)
+- Wijziging: Verkleind en geconverteerd naar WebP
+- Toelichting: Voorbeeld: Roemeense Cașcaval uit Penteleu.
 
 ## Beyaz peynir (tr-beyaz-peynir)
 - Bestand: `assets/cheeses/tr-beyaz-peynir.webp`

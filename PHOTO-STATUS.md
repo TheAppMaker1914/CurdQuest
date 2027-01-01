@@ -1,44 +1,30 @@
-# Fotostatus CurdQuest v0.5.0
+# Fotostatus CurdQuest v0.6.0
 
-- 327 catalogusrecords; 233 met foto (71%); 94 zonder foto.
-- Nederland: 27/100 met foto. Internationaal: 206/227 met foto.
-- 21 nieuwe foto’s ten opzichte van v0.4.0.
+- 327 catalogusrecords; 242 met foto (74%); 85 zonder foto.
+- Nederland: 30/100 met foto. Internationaal: 212/227 met foto.
+- 9 nieuwe foto’s ten opzichte van v0.5.0.
 - 58 ontbrekende foto’s zijn specifieke Hooidammer- of Henri Willig-varianten.
 
-Voor de tweede zoekronde zijn Wikimedia Commons en Open Food Facts opnieuw geraadpleegd. Niet alle bronnen konden worden bereikt en specifieke productnamen of hergebruikrechten waren vaak niet bevestigd. Geen alternatieve kaas als exacte merk- of rijpingsvariant gebruikt. Een voorbeeld van een specifieke kaassoort kan een verpakking tonen en is als voorbeeldproduct gemarkeerd.
+Voor de nieuwe zoekronde zijn Wikimedia Commons en Open Food Facts geraadpleegd. Niet alle bronnen konden worden bereikt; specifieke productnamen of hergebruikrechten waren vaak niet bevestigd. Geen alternatieve kaas als exacte merk- of rijpingsvariant gebruikt. Een voorbeeld van een brede kaassoort kan een verpakking of herkenbare smaakvariant tonen; dit is gemarkeerd als voorbeeldproduct en in de toelichting gespecificeerd.
 
 Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebruik, eventuele bewerking (WebP, schalen) en verspreiding in app en webversie. De oorspronkelijke producentverwijzingen zijn niet zelf een vrijgave van rechten.
 
-## Nieuw in v0.5.0
+## Nieuw in v0.6.0
 
-- Beemster kaas — [foto](https://commons.wikimedia.org/wiki/File:Beemster_detail.jpg)
-- Boerenkaas — [foto](https://commons.wikimedia.org/wiki/File:2022-05-11-Boerenkaas-8725.jpg)
-- Herve — [foto](https://commons.wikimedia.org/wiki/File:Fromage-de-herve.jpg)
-- Edam Holland — [foto](https://world.openfoodfacts.org/product/3216080072425)
-- Edammer jong — [foto](https://world.openfoodfacts.org/product/8710912074922)
-- Hooidammer Koekaas Wortel — [foto](https://commons.wikimedia.org/wiki/File:Hooidammer_wortelkaas.jpg)
-- Hooidammer Hollandse Geitenkaas Jong — [foto](https://commons.wikimedia.org/wiki/File:Hooidammer_geitenkaas_jong_biologisch.JPG)
-- Raclette de Savoie — [foto](https://world.openfoodfacts.org/product/3560070887514)
-- Brocciu — [foto](https://commons.wikimedia.org/wiki/File:Wikicheese_-_Brocciu_Frescu_-_20150417_-_001.jpg)
-- Mimolette — [foto](https://commons.wikimedia.org/wiki/File:WikiCheese_-_Mimolette_extra_vieille_01.jpg)
-- Gorgonzola dolce — [foto](https://world.openfoodfacts.org/product/8021398500042)
-- Gorgonzola piccante — [foto](https://world.openfoodfacts.org/product/8021398443905)
-- Crescenza — [foto](https://world.openfoodfacts.org/product/8008719000702)
-- Quesucos de Liébana — [foto](https://commons.wikimedia.org/wiki/File:Quesuco_de_Li%C3%A9bana_ahumado.png)
-- Afuega’l Pitu — [foto](https://commons.wikimedia.org/wiki/File:Afuega_el_pitu.jpg)
-- L’Etivaz — [foto](https://commons.wikimedia.org/wiki/File:Etivaz.jpg)
-- Havarti — [foto](https://commons.wikimedia.org/wiki/File:Cream_havarti_on_bread.jpg)
-- Tiroler Bergkäse — [foto](https://commons.wikimedia.org/wiki/File:Cheese_retail_portion_Tiroler_Bergk%C3%A4se_2025-02-10_01.jpg)
-- Cashel Blue — [foto](https://commons.wikimedia.org/wiki/File:CashelBlue.JPG)
-- Imeruli — [foto](https://commons.wikimedia.org/wiki/File:Imerian_Cheese.png)
-- Queso fresco — [foto](https://commons.wikimedia.org/wiki/File:Queso_Fresco_Mexicano.jpg)
+- Hollandse geitenkaas — [foto](https://commons.wikimedia.org/wiki/File:Fenegriek_geitenkaas_2024.jpg)
+- Graskaas — [foto](https://commons.wikimedia.org/wiki/File:Winterswijk_(NL),_Wochenmarkt_--_2024_--_4337.jpg)
+- Hollandse schapenkaas — [foto](https://commons.wikimedia.org/wiki/File:Hooidammer_biologische_schapenkaas.JPG)
+- Caciocavallo Silano — [foto](https://world.openfoodfacts.org/product/2315028003185)
+- White Stilton — [foto](https://commons.wikimedia.org/wiki/File:StiltonC.JPG)
+- Schabziger — [foto](https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_und_Schabziger_004.jpg)
+- Tilsiter — [foto](https://commons.wikimedia.org/wiki/File:Tilsiter_CH_1.JPG)
+- Allgäuer Emmentaler — [foto](https://commons.wikimedia.org/wiki/File:K%C3%A4se_auf_dem_Viktualienmarkt_M%C3%BCnchen_01.jpg)
+- Cașcaval — [foto](https://commons.wikimedia.org/wiki/File:Penteleu.jpg)
 
 ## Ontbrekende foto’s
 
 | Kaas | Land | Catalogus-ID | Naslag / producent |
 |---|---|---|---|
-| Hollandse geitenkaas | Nederland | `nl-geit` | — |
-| Graskaas | Nederland | `nl-graskaas` | [Bron](https://www.holland.com/global/tourism/experience/heritage-and-identity/dutch-icons/cheese-the-flavour-of-the-netherlands) |
 | Edammer belegen | Nederland | `nl-edammer-belegen` | [Bron](https://www.holland.com/global/tourism/experience/heritage-and-identity/dutch-icons/cheese-the-flavour-of-the-netherlands) |
 | Boeren-Leidse met sleutels | Nederland | `nl-boeren-leidse-met-sleutels` | [Bron](https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/) |
 | Boeren Goudse oplegkaas | Nederland | `nl-boeren-goudse-oplegkaas` | [Bron](https://en.wikipedia.org/wiki/List_of_Dutch_cheeses) |
@@ -50,7 +36,6 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Hollandse geitenkaas jong | Nederland | `nl-hollandse-geitenkaas-jong` | [Bron](https://www.holland.com/global/tourism/experience/heritage-and-identity/dutch-icons/cheese-the-flavour-of-the-netherlands) |
 | Hollandse geitenkaas belegen | Nederland | `nl-hollandse-geitenkaas-belegen` | [Bron](https://www.holland.com/global/tourism/experience/heritage-and-identity/dutch-icons/cheese-the-flavour-of-the-netherlands) |
 | Hollandse geitenkaas oud | Nederland | `nl-hollandse-geitenkaas-oud` | [Bron](https://www.holland.com/global/tourism/experience/heritage-and-identity/dutch-icons/cheese-the-flavour-of-the-netherlands) |
-| Hollandse schapenkaas | Nederland | `nl-hollandse-schapenkaas` | [Bron](https://www.holland.com/global/tourism/experience/heritage-and-identity/dutch-icons/cheese-the-flavour-of-the-netherlands) |
 | Bastiaansen geitenbrie | Nederland | `nl-bastiaansen-geitenbrie` | [Bron](https://www.udea.nl/brand/bastiaansen) |
 | Hooidammer Baby Koekaas Jersey | Nederland | `nl-hooidammer-baby-koekaas-jersey` | [Bron](https://hooidammer.com/onze-kazen/) |
 | Hooidammer Baby Koekaas Chili | Nederland | `nl-hooidammer-baby-koekaas-chili` | [Bron](https://hooidammer.com/onze-kazen/) |
@@ -110,17 +95,12 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Henri Willig Biologische Koekaas Knoflook | Nederland | `nl-henri-willig-biologische-koekaas-knoflook` | [Bron](https://henriwillig.com/kaas/) |
 | Henri Willig Biologische Koekaas volgens Edammer receptuur | Nederland | `nl-henri-willig-biologische-koekaas-volgens-edammer-receptuur` | [Bron](https://henriwillig.com/kaas/) |
 | Henri Willig Jonge Geitenkaas Honing Tijm | Nederland | `nl-henri-willig-jonge-geitenkaas-honing-tijm` | [Bron](https://henriwillig.com/kaas/) |
-| Caciocavallo Silano | Italië | `it-caciocavallo-silano` | [Bron](https://www.cheese.com/by_country/) |
 | Canestrato Pugliese | Italië | `it-canestrato-pugliese` | [Bron](https://www.cheese.com/by_country/) |
 | Casatella Trevigiana | Italië | `it-casatella-trevigiana` | [Bron](https://www.cheese.com/by_country/) |
 | Spressa delle Giudicarie | Italië | `it-spressa-delle-giudicarie` | [Bron](https://www.cheese.com/by_country/) |
 | Single Gloucester | Verenigd Koninkrijk | `gb-single-gloucester` | [Bron](https://www.cheese.com/by_country/) |
 | Crowdie | Verenigd Koninkrijk | `gb-crowdie` | [Bron](https://www.cheese.com/by_country/) |
 | Caboc | Verenigd Koninkrijk | `gb-caboc` | [Bron](https://www.cheese.com/by_country/) |
-| White Stilton | Verenigd Koninkrijk | `gb-white-stilton` | [Bron](https://www.cheese.com/by_country/) |
-| Schabziger | Zwitserland | `ch-schabziger` | [Bron](https://www.cheese.com/by_country/) |
-| Tilsiter | Zwitserland | `ch-tilsiter` | [Bron](https://www.cheese.com/by_country/) |
-| Allgäuer Emmentaler | Duitsland | `de-allgauer-emmentaler` | [Bron](https://www.cheese.com/by_country/) |
 | Bergader Edelpilz | Duitsland | `de-bergader-edelpilz` | [Bron](https://www.cheese.com/by_country/) |
 | Passendale | België | `be-passendale` | [Bron](https://www.cheese.com/by_country/) |
 | Maredsous | België | `be-maredsous` | [Bron](https://www.cheese.com/by_country/) |
@@ -130,7 +110,6 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Durrus | Ierland | `ie-durrus` | [Bron](https://www.cheese.com/by_country/) |
 | Cahill’s Irish Porter Cheddar | Ierland | `ie-cahills-irish-porter-cheddar` | [Bron](https://www.cheese.com/by_country/) |
 | Slovenská bryndza | Slowakije | `sk-slovenska-bryndza` | [Bron](https://www.cheese.com/by_country/) |
-| Cașcaval | Roemenië | `ro-cascaval` | [Bron](https://www.cheese.com/by_country/) |
 
 ## Beschikbare foto’s
 
@@ -143,6 +122,7 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Beemster kaas | Nederland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Beemster_detail.jpg) |
 | Boerenkaas | Nederland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:2022-05-11-Boerenkaas-8725.jpg) |
 | Friese nagelkaas | Nederland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Belegen_nagelkaas_en_belegen_boerenkaas.jpg) |
+| Hollandse geitenkaas | Nederland | Voorbeeldproduct | [Origineel](https://commons.wikimedia.org/wiki/File:Fenegriek_geitenkaas_2024.jpg) |
 | Brie de Meaux | Frankrijk | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Brie_01.jpg) |
 | Camembert de Normandie | Frankrijk | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Camembert_de_Normandie_(AOP)_11.jpg) |
 | Comté | Frankrijk | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Comte_AOP.jpg) |
@@ -171,6 +151,7 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Goudse kaas extra belegen | Nederland | Voorbeeldproduct | [Origineel](https://world.openfoodfacts.org/product/2305621905245) |
 | Goudse kaas oud | Nederland | Voorbeeldproduct | [Origineel](https://world.openfoodfacts.org/product/4056489105299) |
 | Goudse kaas overjarig | Nederland | Voorbeeldproduct | [Origineel](https://world.openfoodfacts.org/product/4068428048246) |
+| Graskaas | Nederland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Winterswijk_(NL),_Wochenmarkt_--_2024_--_4337.jpg) |
 | Noord-Hollandse Gouda | Nederland | Voorbeeldproduct | [Origineel](https://world.openfoodfacts.org/product/8717389470738) |
 | Gouda Holland | Nederland | Voorbeeldproduct | [Origineel](https://world.openfoodfacts.org/product/4065019034039) |
 | Edam Holland | Nederland | Voorbeeldproduct | [Origineel](https://world.openfoodfacts.org/product/3216080072425) |
@@ -178,6 +159,7 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Leerdammer | Nederland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Leerdammer_kaas.jpg) |
 | Rotterdamsche Oude | Nederland | Productfoto | [Origineel](https://world.openfoodfacts.org/product/8717389380525) |
 | Old Amsterdam | Nederland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Whole_rounds_of_Old_Amsterdam.jpg) |
+| Hollandse schapenkaas | Nederland | Voorbeeldproduct | [Origineel](https://commons.wikimedia.org/wiki/File:Hooidammer_biologische_schapenkaas.JPG) |
 | Beemster Jong Belegen 48+ | Nederland | Productfoto | [Origineel](https://world.openfoodfacts.org/product/06219604) |
 | Beemster Jong 48+ | Nederland | Productfoto | [Origineel](https://world.openfoodfacts.org/product/8712243041888) |
 | Beemster Extra Oud 48+ | Nederland | Productfoto | [Origineel](https://world.openfoodfacts.org/product/8712243042144) |
@@ -232,6 +214,7 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Taleggio | Italië | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Taleggio_vecchia_lavorazione_(3323694182).jpg) |
 | Fontina | Italië | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Fontina_DOP.jpg) |
 | Provolone Valpadana | Italië | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Provolone_watermelon_shape.jpg) |
+| Caciocavallo Silano | Italië | Voorbeeldproduct | [Origineel](https://world.openfoodfacts.org/product/2315028003185) |
 | Scamorza | Italië | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Scamorza_chez_un_fromager.jpg) |
 | Ricotta | Italië | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Ricotta_fresca.jpg) |
 | Ricotta salata | Italië | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Ricotta_salata_al_mercato_di_Siracusa.jpg) |
@@ -294,6 +277,7 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Stinking Bishop | Verenigd Koninkrijk | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:A_slice_of_Stinking_Bishop_cheese.jpg) |
 | Shropshire Blue | Verenigd Koninkrijk | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Shropshire_Blue.jpg) |
 | Dorset Blue Vinny | Verenigd Koninkrijk | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Dorset_Blue_Vinney_cheese.jpg) |
+| White Stilton | Verenigd Koninkrijk | Voorbeeldproduct | [Origineel](https://commons.wikimedia.org/wiki/File:StiltonC.JPG) |
 | Sbrinz | Zwitserland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:SbrinzAOC.jpg) |
 | Tête de Moine | Zwitserland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:2008-02-22TetedeMoine03.jpg) |
 | Vacherin Fribourgeois | Zwitserland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Rolf_Beeler_Vacherin_Fribourgeois.png) |
@@ -301,6 +285,9 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Raclette du Valais | Zwitserland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Walliser_teller.jpg) |
 | L’Etivaz | Zwitserland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Etivaz.jpg) |
 | Berner Alpkäse | Zwitserland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Hobelkaese_8364.jpg) |
+| Schabziger | Zwitserland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_und_Schabziger_004.jpg) |
+| Tilsiter | Zwitserland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Tilsiter_CH_1.JPG) |
+| Allgäuer Emmentaler | Duitsland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:K%C3%A4se_auf_dem_Viktualienmarkt_M%C3%BCnchen_01.jpg) |
 | Handkäse | Duitsland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Handkaese_20060117.jpg) |
 | Harzer | Duitsland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Harzer_K%C3%A4se.jpg) |
 | Quark | Duitsland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Skimmed_milk_quark_on_spoon.jpg) |
@@ -351,6 +338,7 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Oštiepok | Slowakije | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:O%C5%A1tiepok.JPG) |
 | Paški sir | Kroatië | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Pa%C5%A1ki_sir.JPG) |
 | Telemea | Roemenië | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Telemea.jpg) |
+| Cașcaval | Roemenië | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Penteleu.jpg) |
 | Beyaz peynir | Turkije | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:White_cheese_from_Turkey.jpg) |
 | Kaşar | Turkije | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Ka%C5%9Far_peyniri.jpg) |
 | Tulum | Turkije | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Turkish_cheese._Istanbul,_Turkey,_Southeastern_Europe.jpg) |

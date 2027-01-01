@@ -1,4 +1,4 @@
-# CurdQuest — v0.5.0
+# CurdQuest — v0.6.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
@@ -25,6 +25,7 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - js/storage.js: lokale opslag
 - js/app.js: schermen, beoordelingen, paspoort, verlanglijst, back-up
 - js/missions.js: tien ontdekkingsmissies, voortgang op basis van unieke kazen en missie-suggesties
+- js/taste-profile.js: lokaal berekend smaakprofiel en gepersonaliseerde aanbevelingen
 - data/world-map.js: vereenvoudigde offline wereldkaart
 - js/world-map.js: interactie, zoom, voortgang en landselectie
 - MAP-CREDITS.md: bron en licentie van de kaart
@@ -32,6 +33,13 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.6.0
+Persoonlijk smaakprofiel op de profielpagina. Het toont de gemiddelde intensiteit van de optionele smaakvelden (0–10) van kazen die gemiddeld 4 sterren of meer kregen. Eerst worden meerdere proefmomenten per kaas gemiddeld en vervolgens de verschillende favoriete kazen; ontbrekende waarden worden niet ingevuld of als nul geteld. De favorieten en voorkeuren worden steeds afgeleid uit de bestaande proefgegevens, zonder nieuwe opslagvelden.
+
+Persoonlijke aanbevelingen op Home en Profiel, met maximaal 24 suggesties in een apart zoekfilter. Vanaf een favoriete kaas (gemiddeld 4 sterren of hoger) vergelijkt een lokale regelgebaseerde berekening kaassoort, melksoort en in mindere mate herkomst met eerdere beoordelingen. Lage scores temperen de voorkeur, kleine steekproeven worden afgezwakt en variatie tussen suggesties wordt bevorderd. De tekst bij een advies benoemt de gedeelde kenmerken; de app voorspelt geen specifieke smaakintensiteit of matchpercentage van een onbekende kaas. Aanbevelingen sluiten reeds beoordeelde kazen uit. De voortgang herberekent na toevoegen, aanpassen of verwijderen van proefmomenten. Geen online accounts, database, externe AI of API-calls tijdens gebruik.
+
+9 extra lokale foto’s: 242 van de 327 kazen hebben nu een foto; 85 ontbreken nog. De herkomst en licentie staan in de app en in PHOTO-CREDITS.md. PHOTO-STATUS.md vermeldt de resterende fotowensen.
 
 ## Versie 0.5.0
 Tien ontdekkingsmissies in het kaaspaspoort, met de volgende open missie op Home. Missies tellen unieke geproefde kaas-ID’s, verschillende landen, melksoorten of kaassoorten. Een tweede beoordeling van dezelfde kaas telt niet opnieuw mee. Bestaande beoordelingen tellen automatisch mee; wijzigingen of verwijderingen herberekenen de voortgang. De knop 'Ontdek passende kazen' opent het zoekscherm met alleen kazen die de missie verder helpen. Afgeronde missies tonen de bijdragende reeds geproefde kazen. Er zijn geen nieuwe opslagvelden, accounts of online database nodig.
