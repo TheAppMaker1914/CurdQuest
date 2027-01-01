@@ -1,4 +1,4 @@
-# CurdQuest — v0.9.0
+# CurdQuest — v0.10.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
@@ -32,11 +32,21 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - js/statistics.js: lokale proefstatistieken, records, maandgrafiek en tijdlijn
 - data/world-map.js: vereenvoudigde offline wereldkaart
 - js/world-map.js: interactie, zoom, voortgang en landselectie
-- MAP-CREDITS.md: bron en licentie van de kaart
+- data/region-maps.js: 625 vereenvoudigde bestuurlijke kaartgebieden in 29 landen
+- js/region-map.js: selectie, regionale voortgang en koppeling naar de catalogus
+- tools/build-region-maps.py: optioneel reproduceerbaar kaartgenerator-script
+- MAP-CREDITS.md: bron en licentie van de kaarten
 - tests/smoke-test.js: geautomatiseerde gegevens- en schermlogicatest (uitvoeren met `node tests/smoke-test.js`)
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.10.0
+De wereldkaart in het kaaspaspoort opent nu bij landselectie een interactieve regiokaart. Alle 29 cataloguslanden hebben een lokale kaart met bestuurlijke gebieden (625 in totaal), waaronder 13 regio’s van Europees Frankrijk, 20 Italiaanse regio’s en 12 Nederlandse provincies. De kleuren vertegenwoordigen je proefvoortgang, net als op de wereldkaart. Tik op een gebied of gebruik de keuzelijst om de voortgang van het gebied en de gekoppelde kaasstreken te zien. Bekijk alle passende kazen of uitsluitend nog niet geproefde kazen in Ontdekken. Wis het kaartgebied om weer alle kazen van het geselecteerde land te zien.
+
+Bestuurlijke regio’s en kaasstreken zijn verschillende begrippen. Historische of geografische herkomstlabels zijn gekoppeld waar een verdedigbare associatie bestaat; een kaas kan in meerdere gebieden meetellen. Landtotalen tellen iedere kaas eenmaal. Niet gekoppelde en landbrede regio’s blijven beschikbaar via Alle kaasstreken. De kaart toont niet alle overzeese gebieden; beperkingen staan bij het betreffende land. De kaart gebruikt lokale vereenvoudigde grenzen en is niet bedoeld als een exacte geografische aanduiding van productiegebieden.
+
+De bestaande catalogus, foto’s (248 van 327), opslagvelden, proefgegevens en voortgang blijven ongewijzigd. Geen externe kaartdiensten, accounts, API-sleutels of nieuwe abonnementen.
 
 ## Versie 0.9.0
 Afhankelijk regiofilter in Ontdekken en Proeven: kies een land om de bijbehorende catalogusregio’s te zien. Een landkeuze reset de regio; bestaande filters blijven actief. In het kaaspaspoort opent een landalbum met voortgang per regio en directe links naar alle of nog niet geproefde kazen uit het land en de kazen van een regio. De regio’s komen uit de catalogus; landbrede en ontbrekende herkomsten worden weergegeven als "Regio niet gespecificeerd". Expliciete meerdere regio’s (gescheiden door een schuine streep) tellen mee in iedere betrokken regio. Een landtotaal telt een kaas maar één keer. Er zijn geen nieuwe geometrische regiokaarten toegevoegd.
