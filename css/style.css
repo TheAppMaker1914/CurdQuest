@@ -99,3 +99,23 @@
 .qm-credit{font-size:10px;color:var(--muted);margin:10px 0 0}
 .qm-credit a{color:var(--green)}
 @media(max-width:650px){.quest-map{padding:13px}.qm-heading h2{font-size:20px}.qm-heading p{font-size:12px}.qm-total strong{font-size:19px}.qm-total{font-size:10px}.qm-frame svg{aspect-ratio:1.55/1}.qm-legend{gap:7px 10px;font-size:10px}.qm-legend i{width:10px;height:10px}.qm-detail{padding:11px}.qm-name h3{font-size:16px}.qm-fraction strong{font-size:19px}.qm-fraction span{font-size:10px}}
+
+/* Ontdekkingsmissies */
+.mission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mission-card{margin:0;display:flex;flex-direction:column;gap:12px;border:1px solid #e2dfd3}
+.mission-top{display:flex;align-items:center;gap:10px}
+.mission-icon{background:#f7ecd0;border-radius:12px;width:46px;height:46px;display:grid;place-items:center;flex:none;font-size:26px}
+.mission-top h3{line-height:1.2;font-size:16px;margin:0 0 3px}
+.mission-state{font-size:11px;color:#6b7769;font-weight:650}
+.mission-count{color:#34533a;font-size:16px;white-space:nowrap;align-self:start;margin-top:3px}
+.mission-card p{color:var(--muted);font-size:13px;margin:0;line-height:1.45;flex:1}
+.mission-card .progress{height:8px;margin:0}
+.mission-card .btn{width:100%;margin-top:0}
+.mission-complete{background:#f2f7ef;border-color:#c3d6bc}
+.mission-complete .mission-icon{background:#dcebd4}
+.mission-complete .mission-state{color:#2e6d44}
+.mission-filter{display:flex;align-items:center;gap:12px;padding:13px;border:1px solid #ded5b8;border-radius:12px;background:#fff2cf;margin:14px 0}
+.mission-filter>span{font-size:26px;flex:none}
+.mission-filter strong{font-size:14px}
+.mission-filter p{font-size:12px;margin:4px 0 0;color:var(--muted)}
+@media(max-width:600px){.mission-grid{grid-template-columns:1fr}.mission-filter{flex-wrap:wrap}.mission-filter .btn{margin-left:auto}}

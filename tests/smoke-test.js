@@ -15,14 +15,14 @@ svg.querySelectorAll=s=>s==="[data-map-code]"?selectable:[];
 svg.getScreenCTM=()=>({a:1});
 mapHost.querySelector=s=>s==="svg"?svg:s==="select"?drop:s==="#quest-map-detail"?panel:tools.get(s.match(/data-map-view="(.*?)"/)?.[1]);
 nodes.set("#quest-map",mapHost);
-for(const f of ["js/config.js","data/cheeses.js","data/photos.js","js/storage.js","data/world-map.js","js/world-map.js","js/app.js"])vm.runInContext(fs.readFileSync(path.join(root,f),"utf8"),ctx);
+for(const f of ["js/config.js","data/cheeses.js","data/photos.js","js/storage.js","data/world-map.js","js/world-map.js","js/missions.js","js/app.js"])vm.runInContext(fs.readFileSync(path.join(root,f),"utf8"),ctx);
 const run=code=>vm.runInContext(code,ctx);
 assert.equal(run("CHEESES.length"),327);
 assert.equal(run("CHEESES.filter(c=>c.countryCode==='NL').length"),100);
 assert.equal(run("new Set(CHEESES.map(c=>c.countryCode)).size"),29);
 assert.equal(run("new Set(CHEESES.map(c=>c.id)).size"),327);
 assert.equal(run("CHEESES.every(c=>WORLD_MAP_DATA.some(r=>r[0]===c.countryCode))"),true);
-assert.equal(run("Object.keys(CHEESE_PHOTOS).length"),212);
+assert.equal(run("Object.keys(CHEESE_PHOTOS).length"),233);
 for(const [id,p] of Object.entries(run("CHEESE_PHOTOS"))){
   assert(run("CHEESES.some(c=>c.id==="+JSON.stringify(id)+")"));
   assert(fs.existsSync(path.join(root,p.path)));
@@ -62,4 +62,30 @@ run("state().reviews.push({id:'r2',cheeseId:'fr-roq',rating:5,date:'1-1-2027',cr
 assert.equal(run("QuestMap.groups(all(),unique()).get('FR').tried"),1);
 assert.equal(JSON.parse(storage.get("cheese-discovery-v1")).reviews.length,2);
 assert(run("passport().includes('2 / 328')"));
+// Missies gebruiken bestaande proefmomenten, tellen dubbele beoordelingen niet dubbel, en reageren op wijzigingen.
+assert.equal(run("Missions.all(all(),unique()).length"),10);
+assert.equal(run("Missions.evaluate(Missions.get('first-five'),all(),unique()).progress"),2);
+assert.equal(run("Missions.evaluate(Missions.get('three-countries'),all(),unique()).progress"),2);
+assert(run("passport().includes('Ontdekkingsmissies')"));
+assert(run("home().includes('Jouw volgende missie')"));
+run("state().reviews.push({...state().reviews[0],id:'duplicate'})");
+assert.equal(run("Missions.evaluate(Missions.get('first-five'),all(),unique()).progress"),2);
+run("state().reviews.pop()");
+function clickApp(dataset){handlers.click[0]({target:{closest:s=>s==="button"?make(dataset):null}})}
+clickApp({mission:"three-countries"});
+assert.equal(run("page"),"discover");assert.equal(run("filter.mission"),"three-countries");
+assert(run("discover().includes('Over de grens')"));
+assert(run("filteredCheeses().every(c=>!['NL','FR'].includes(c.countryCode))"));
+clickApp({action:"clear-mission"});assert.equal(run("filter.mission"),"");
+assert.equal(run("filteredCheeses().length"),328);
+clickApp({mission:"dutch-tour"});
+assert.equal(run("filteredCheeses().length"),100);
+assert(run("filteredCheeses().every(c=>c.countryCode==='NL'&&!unique().has(c.id))"));
+run("state().reviews.push(...['nl-edam','nl-leiden','nl-maasdam'].map((cheeseId,i)=>({...state().reviews[0],id:'mission-'+i,cheeseId})))");
+assert(run("Missions.evaluate(Missions.get('first-five'),all(),unique()).complete"));
+clickApp({mission:"first-five"});assert.equal(run("filteredCheeses().length"),5);
+assert(run("filteredCheeses().every(c=>unique().has(c.id))"));
+run("state().reviews=state().reviews.filter(r=>!r.id.startsWith('mission-'))");
+assert(!run("Missions.evaluate(Missions.get('first-five'),all(),unique()).complete"));
+console.log("PASS: missies, dubbele beoordelingen, bestaande voortgang, filters, afgeronde missies, verwijderen en herberekenen.");
 console.log("PASS: catalog, foto's, bestaande data, 29 kaartlanden, kleurstatussen, landselectie, kaartzoom, filter links, beoordelingstekst, nieuwe voortgang, opslag en back-up.");

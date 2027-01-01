@@ -1,4 +1,4 @@
-# CurdQuest — v0.4.0
+# CurdQuest — v0.5.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
@@ -24,6 +24,7 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - data/photos.js: fotobestanden en licenties
 - js/storage.js: lokale opslag
 - js/app.js: schermen, beoordelingen, paspoort, verlanglijst, back-up
+- js/missions.js: tien ontdekkingsmissies, voortgang op basis van unieke kazen en missie-suggesties
 - data/world-map.js: vereenvoudigde offline wereldkaart
 - js/world-map.js: interactie, zoom, voortgang en landselectie
 - MAP-CREDITS.md: bron en licentie van de kaart
@@ -31,6 +32,11 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.5.0
+Tien ontdekkingsmissies in het kaaspaspoort, met de volgende open missie op Home. Missies tellen unieke geproefde kaas-ID’s, verschillende landen, melksoorten of kaassoorten. Een tweede beoordeling van dezelfde kaas telt niet opnieuw mee. Bestaande beoordelingen tellen automatisch mee; wijzigingen of verwijderingen herberekenen de voortgang. De knop 'Ontdek passende kazen' opent het zoekscherm met alleen kazen die de missie verder helpen. Afgeronde missies tonen de bijdragende reeds geproefde kazen. Er zijn geen nieuwe opslagvelden, accounts of online database nodig.
+
+21 extra lokale foto’s: 233 van de 327 kazen hebben nu een foto; 94 ontbreken nog. De herkomst en licentie staan in de app en in PHOTO-CREDITS.md. PHOTO-STATUS.md vermeldt de resterende fotowensen.
 
 ## Versie 0.4.0
 212 van de 327 catalogusrecords hebben een lokale foto (183 nieuw). Maker, licentie en bron staan bij elke foto. Productverpakkingen en voorbeeldproducten zijn apart gelabeld. Voor 115 records is nog geen passende foto gevonden. Er zijn geen externe afbeeldings-API’s, abonnementen, online accounts of database toegevoegd. De catalogus en lokale opslag zijn ongewijzigd.

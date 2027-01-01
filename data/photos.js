@@ -39,6 +39,27 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "nl-beemster": {
+    "path": "assets/cheeses/nl-beemster.webp",
+    "title": "Beemster detail.jpg",
+    "author": "Drmies",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beemster_detail.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: extra gerijpte Beemster."
+  },
+  "nl-boeren": {
+    "path": "assets/cheeses/nl-boeren.webp",
+    "title": "2022-05-11-Boerenkaas-8725.jpg",
+    "author": "Superbass",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022-05-11-Boerenkaas-8725.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
   "nl-fries": {
     "path": "assets/cheeses/nl-fries.webp",
     "title": "Belegen nagelkaas en belegen boerenkaas.jpg",
@@ -250,6 +271,16 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "be-herve": {
+    "path": "assets/cheeses/be-herve.webp",
+    "title": "Fromage-de-herve.jpg",
+    "author": "Bagou01",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fromage-de-herve.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
   "de-all": {
     "path": "assets/cheeses/de-all.webp",
     "title": "Allgaeuer Bergkaese - 2014-11-28 (1).jpg",
@@ -348,6 +379,28 @@ const CHEESE_PHOTOS = {
     "sourceType": "Open Food Facts",
     "kind": "example"
   },
+  "nl-edam-holland": {
+    "path": "assets/cheeses/nl-edam-holland.webp",
+    "title": "Édam",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/3216080072425",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "nl-edammer-jong": {
+    "path": "assets/cheeses/nl-edammer-jong.webp",
+    "title": "Queso Edam Bola Tierno",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8710912074922",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
   "nl-leerdammer": {
     "path": "assets/cheeses/nl-leerdammer.webp",
     "title": "Leerdammer kaas.jpg",
@@ -411,6 +464,28 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Open Food Facts",
     "kind": "product"
+  },
+  "nl-hooidammer-koekaas-wortel": {
+    "path": "assets/cheeses/nl-hooidammer-koekaas-wortel.webp",
+    "title": "Hooidammer wortelkaas.jpg",
+    "author": "Queeste",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hooidammer_wortelkaas.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Foto van deze Hooidammer-kaas."
+  },
+  "nl-hooidammer-hollandse-geitenkaas-jong": {
+    "path": "assets/cheeses/nl-hooidammer-hollandse-geitenkaas-jong.webp",
+    "title": "Hooidammer geitenkaas jong biologisch.JPG",
+    "author": "Queeste",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hooidammer_geitenkaas_jong_biologisch.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Foto van deze Hooidammer-kaas."
   },
   "nl-henri-willig-baby-biologische-jersey": {
     "path": "assets/cheeses/nl-henri-willig-baby-biologische-jersey.webp",
@@ -624,6 +699,17 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "fr-raclette-de-savoie": {
+    "path": "assets/cheeses/fr-raclette-de-savoie.webp",
+    "title": "Raclette de Savoie IGP",
+    "author": "org-carrefour (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/3560070887514",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
   "fr-ossau-iraty": {
     "path": "assets/cheeses/fr-ossau-iraty.webp",
     "title": "Ossau-Iraty.jpg",
@@ -633,6 +719,17 @@ const CHEESE_PHOTOS = {
     "source": "https://commons.wikimedia.org/wiki/File:Ossau-Iraty.jpg",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
+  },
+  "fr-brocciu": {
+    "path": "assets/cheeses/fr-brocciu.webp",
+    "title": "Wikicheese - Brocciu Frescu - 20150417 - 001.jpg",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikicheese_-_Brocciu_Frescu_-_20150417_-_001.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: verse Brocciu, in de verpakking."
   },
   "fr-banon": {
     "path": "assets/cheeses/fr-banon.webp",
@@ -814,6 +911,17 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "fr-mimolette": {
+    "path": "assets/cheeses/fr-mimolette.webp",
+    "title": "WikiCheese - Mimolette extra vieille 01.jpg",
+    "author": "Pierre-Yves Beaudouin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WikiCheese_-_Mimolette_extra_vieille_01.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: extra oude Mimolette."
+  },
   "fr-boursin": {
     "path": "assets/cheeses/fr-boursin.webp",
     "title": "Boursin.jpg",
@@ -973,6 +1081,28 @@ const CHEESE_PHOTOS = {
     "source": "https://commons.wikimedia.org/wiki/File:Murazzano_DOP_(formaggio).jpg",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
+  },
+  "it-gorgonzola-dolce": {
+    "path": "assets/cheeses/it-gorgonzola-dolce.webp",
+    "title": "gorgonzola dolce",
+    "author": "telperion87 (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8021398500042",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "it-gorgonzola-piccante": {
+    "path": "assets/cheeses/it-gorgonzola-piccante.webp",
+    "title": "Gorgonzola piccante",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8021398443905",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
   },
   "it-pecorino-toscano": {
     "path": "assets/cheeses/it-pecorino-toscano.webp",
@@ -1134,6 +1264,17 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "it-crescenza": {
+    "path": "assets/cheeses/it-crescenza.webp",
+    "title": "Crescenza cremosa",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8008719000702",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
   "it-stracciatella-di-bufala": {
     "path": "assets/cheeses/it-stracciatella-di-bufala.webp",
     "title": "Stracciatella formaggio fresco 2.jpg",
@@ -1234,6 +1375,17 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "es-quesucos-de-liebana": {
+    "path": "assets/cheeses/es-quesucos-de-liebana.webp",
+    "title": "Quesuco de Liébana ahumado.png",
+    "author": "Pampuco",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quesuco_de_Li%C3%A9bana_ahumado.png",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: gerookte Quesuco de Liébana."
+  },
   "es-gamonedo": {
     "path": "assets/cheeses/es-gamonedo.webp",
     "title": "Gamonedo b.JPG",
@@ -1241,6 +1393,16 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Gamonedo_b.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-afuegal-pitu": {
+    "path": "assets/cheeses/es-afuegal-pitu.webp",
+    "title": "Afuega el pitu.jpg",
+    "author": "Amasuela - Luis Lafuente Agudín",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Afuega_el_pitu.jpg",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
@@ -1495,6 +1657,16 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons",
     "note": "Raclettekaas op een Wallis-proeverij met vleeswaren."
+  },
+  "ch-letivaz": {
+    "path": "assets/cheeses/ch-letivaz.webp",
+    "title": "Etivaz.jpg",
+    "author": "Guy Waterval",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Etivaz.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "ch-berner-alpkase": {
     "path": "assets/cheeses/ch-berner-alpkase.webp",
@@ -1788,6 +1960,17 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "dk-havarti": {
+    "path": "assets/cheeses/dk-havarti.webp",
+    "title": "Cream havarti on bread.jpg",
+    "author": "Ulaek",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cream_havarti_on_bread.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: een plak Deense roomhavarti op brood."
+  },
   "dk-danbo": {
     "path": "assets/cheeses/dk-danbo.webp",
     "title": "Danbo Cheese.jpg",
@@ -1868,6 +2051,16 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "at-tiroler-bergkase": {
+    "path": "assets/cheeses/at-tiroler-bergkase.webp",
+    "title": "Cheese retail portion Tiroler Bergkäse 2025-02-10 01.jpg",
+    "author": "Leonhard Lenz",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheese_retail_portion_Tiroler_Bergk%C3%A4se_2025-02-10_01.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
   "at-tiroler-graukase": {
     "path": "assets/cheeses/at-tiroler-graukase.webp",
     "title": "Tyrolean grey cheese Loaf Cut.jpg",
@@ -1885,6 +2078,16 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Sura-Kees.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ie-cashel-blue": {
+    "path": "assets/cheeses/ie-cashel-blue.webp",
+    "title": "CashelBlue.JPG",
+    "author": "AchilleT",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:CashelBlue.JPG",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
@@ -2018,6 +2221,16 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "ge-imeruli": {
+    "path": "assets/cheeses/ge-imeruli.webp",
+    "title": "Imerian Cheese.png",
+    "author": "Malkhaz Tchubabria",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Imerian_Cheese.png",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
   "in-paneer": {
     "path": "assets/cheeses/in-paneer.webp",
     "title": "Panir Paneer Indian cheese fresh.jpg",
@@ -2045,6 +2258,16 @@ const CHEESE_PHOTOS = {
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cotija_(5200441615).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "mx-queso-fresco": {
+    "path": "assets/cheeses/mx-queso-fresco.webp",
+    "title": "Queso Fresco Mexicano.jpg",
+    "author": "Nsaum75",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_Fresco_Mexicano.jpg",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
