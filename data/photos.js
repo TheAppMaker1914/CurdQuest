@@ -2229,6 +2229,18 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "ie-durrus": {
+    "path": "assets/cheeses/ie-durrus.webp",
+    "title": "Ardrahan & Durrus (13910989260)",
+    "author": "Ryan Snyder",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ardrahan_%26_Durrus_(13910989260).jpg",
+    "modified": "Uitsnede van Durrus met bijbehorend etiket; verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "kind": "photo",
+    "note": "De kaas rechts op de oorspronkelijke foto is duidelijk aangeduid als Durrus."
+  },
   "ie-gubbeen": {
     "path": "assets/cheeses/ie-gubbeen.webp",
     "title": "Cheese 61 bg 080106.jpg",

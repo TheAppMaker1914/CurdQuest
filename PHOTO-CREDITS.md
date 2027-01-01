@@ -1,6 +1,6 @@
 # Fotovermeldingen
 
-CurdQuest bevat 247 foto’s van de 327 catalogusrecords. De foto’s zijn lokaal opgeslagen. De onderstaande gegevens gelden uitsluitend voor de vermelde foto’s. Open Food Facts-productfoto’s tonen verpakkingen; de fotolicentie verleent geen merk- of afzonderlijke rechten op verpakkingsontwerpen. Bij algemene kaassoorten is een voorbeeldproduct of smaakvariant als zodanig gemarkeerd.
+CurdQuest bevat 248 foto’s van de 327 catalogusrecords. De foto’s zijn lokaal opgeslagen. De onderstaande gegevens gelden uitsluitend voor de vermelde foto’s. Open Food Facts-productfoto’s tonen verpakkingen; de fotolicentie verleent geen merk- of afzonderlijke rechten op verpakkingsontwerpen. Bij algemene kaassoorten is een voorbeeldproduct of smaakvariant als zodanig gemarkeerd.
 
 De beelden zijn verkleind en omgezet naar WebP. Bron, maker, licentie en eventuele wijziging zijn ook in de app zichtbaar.
 
@@ -1774,6 +1774,15 @@ Later versions were uploaded by Iain at en.wikipedia.
 - Licentie: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:CashelBlue.JPG)
 - Wijziging: Verkleind en geconverteerd naar WebP
+
+## Durrus (ie-durrus)
+- Bestand: `assets/cheeses/ie-durrus.webp`
+- Titel: Ardrahan & Durrus (13910989260)
+- Maker: Ryan Snyder
+- Licentie: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Ardrahan_%26_Durrus_(13910989260).jpg)
+- Wijziging: Uitsnede van Durrus met bijbehorend etiket; verkleind en geconverteerd naar WebP
+- Toelichting: De kaas rechts op de oorspronkelijke foto is duidelijk aangeduid als Durrus.
 
 ## Gubbeen (ie-gubbeen)
 - Bestand: `assets/cheeses/ie-gubbeen.webp`

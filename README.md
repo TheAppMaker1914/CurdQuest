@@ -1,4 +1,4 @@
-# CurdQuest — v0.8.0
+# CurdQuest — v0.9.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
@@ -28,6 +28,8 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - js/taste-profile.js: lokaal berekend smaakprofiel en gepersonaliseerde aanbevelingen
 - js/progression.js: XP, twaalf niveaus, 22 onderscheidingen en afgeleide voortgang
 - js/routes.js: acht proefroutes en twaalf streekcollecties met vaste catalogus-ID’s
+- js/regions.js: regionale filters en landalbums
+- js/statistics.js: lokale proefstatistieken, records, maandgrafiek en tijdlijn
 - data/world-map.js: vereenvoudigde offline wereldkaart
 - js/world-map.js: interactie, zoom, voortgang en landselectie
 - MAP-CREDITS.md: bron en licentie van de kaart
@@ -35,6 +37,13 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.9.0
+Afhankelijk regiofilter in Ontdekken en Proeven: kies een land om de bijbehorende catalogusregio’s te zien. Een landkeuze reset de regio; bestaande filters blijven actief. In het kaaspaspoort opent een landalbum met voortgang per regio en directe links naar alle of nog niet geproefde kazen uit het land en de kazen van een regio. De regio’s komen uit de catalogus; landbrede en ontbrekende herkomsten worden weergegeven als "Regio niet gespecificeerd". Expliciete meerdere regio’s (gescheiden door een schuine streep) tellen mee in iedere betrokken regio. Een landtotaal telt een kaas maar één keer. Er zijn geen nieuwe geometrische regiokaarten toegevoegd.
+
+In Profiel staat een pagina Mijn statistieken met top 10 beoordeelde kazen (op gemiddelde score per kaas), gemiddelde beoordelingen per land, regio, melk- en kaassoort, 12 kalendermaanden met proefmomenten en eerste ontdekkingen, persoonlijke records, en een tijdlijn van eerste bekende proefdata. De gemiddelden geven elke unieke kaas hetzelfde gewicht. Proefmomenten tellen afzonderlijk mee in de maandgrafiek. Datum wordt geïnterpreteerd uit het bestaande Nederlandse of ISO-datumveld, met aanmaaktijd als terugval. De statistieken herberekenen bij verwijderen/bewerken en vereisen geen nieuwe opslagvelden. Geen online dienst of account.
+
+Eén extra foto: Durrus. 248 van de 327 kazen hebben nu een foto; 79 ontbreken nog. Bron en licentie staan in de app en PHOTO-CREDITS.md.
 
 ## Versie 0.8.0
 Acht virtuele kaasroutes en twaalf streekcollecties, bereikbaar via Home en het kaaspaspoort. Elke route heeft een vaste selectie kazen en een lijst proefstops met foto, regio en proefstatus. Je kiest zelf de volgorde; de suggestie voor de volgende proefstop verwijst naar de eerstvolgende niet beoordeelde kaas. Filter op type collectie en voortgang. Voltooi een selectie om een kaasstempel te verdienen. Een kaas kan in verschillende collecties meetellen, maar slechts eenmaal per collectie. Alle stempels zijn afgeleid van de actuele beoordelingen; bij verwijdering kan een stempel verloren gaan. Het bestaande XP-systeem en de oorspronkelijke badges zijn ongewijzigd.

@@ -1,17 +1,17 @@
-# Fotostatus CurdQuest v0.8.0
+# Fotostatus CurdQuest v0.9.0
 
-- 327 catalogusrecords; 247 met foto (76%); 80 zonder foto.
-- Nederland: 32/100 met foto. Internationaal: 215/227 met foto.
-- 1 nieuwe foto ten opzichte van v0.7.0.
+- 327 catalogusrecords; 248 met foto (76%); 79 zonder foto.
+- Nederland: 32/100 met foto. Internationaal: 216/227 met foto.
+- 1 nieuwe foto ten opzichte van v0.8.0.
 - 58 ontbrekende foto’s zijn specifieke Hooidammer- of Henri Willig-varianten.
 
-Voor de nieuwe zoekronde zijn Wikimedia Commons en Open Food Facts geraadpleegd. Niet alle bronnen konden worden bereikt; specifieke productnamen of hergebruikrechten waren vaak niet bevestigd. Geen alternatieve kaas als exacte merk- of rijpingsvariant gebruikt. Een voorbeeld van een brede kaassoort kan een verpakking of herkenbare smaakvariant tonen; dit is gemarkeerd als voorbeeldproduct en in de toelichting gespecificeerd.
+Voor de nieuwe zoekronde zijn Wikimedia Commons geraadpleegd. Niet alle bronnen konden worden bereikt; specifieke productnamen of hergebruikrechten waren vaak niet bevestigd. Geen alternatieve kaas als exacte merk- of rijpingsvariant gebruikt. Een voorbeeld van een brede kaassoort kan een verpakking of herkenbare smaakvariant tonen; dit is gemarkeerd als voorbeeldproduct en in de toelichting gespecificeerd.
 
 Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebruik, eventuele bewerking (WebP, schalen) en verspreiding in app en webversie. De oorspronkelijke producentverwijzingen zijn niet zelf een vrijgave van rechten.
 
-## Nieuw in v0.8.0
+## Nieuw in v0.9.0
 
-- Bergader Edelpilz — [foto](https://world.openfoodfacts.org/product/4006402100832)
+- Durrus — [foto](https://commons.wikimedia.org/wiki/File:Ardrahan_%26_Durrus_(13910989260).jpg)
 
 ## Ontbrekende foto’s
 
@@ -95,7 +95,6 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Père Joseph | België | `be-pere-joseph` | [Bron](https://www.cheese.com/by_country/) |
 | Samsø | Denemarken | `dk-sams` | [Bron](https://www.cheese.com/by_country/) |
 | Vorarlberger Bergkäse | Oostenrijk | `at-vorarlberger-bergkase` | [Bron](https://www.cheese.com/by_country/) |
-| Durrus | Ierland | `ie-durrus` | [Bron](https://www.cheese.com/by_country/) |
 | Slovenská bryndza | Slowakije | `sk-slovenska-bryndza` | [Bron](https://www.cheese.com/by_country/) |
 
 ## Beschikbare foto’s
@@ -320,6 +319,7 @@ Bij producentenfoto’s: vraag voor publicatie toestemming voor commercieel gebr
 | Tiroler Graukäse | Oostenrijk | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Tyrolean_grey_cheese_Loaf_Cut.jpg) |
 | Montafoner Sura Kees | Oostenrijk | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Sura-Kees.JPG) |
 | Cashel Blue | Ierland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:CashelBlue.JPG) |
+| Durrus | Ierland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Ardrahan_%26_Durrus_(13910989260).jpg) |
 | Gubbeen | Ierland | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Cheese_61_bg_080106.jpg) |
 | Cahill’s Irish Porter Cheddar | Ierland | Kaasfoto | [Origineel](https://www.flickr.com/photos/67975030@N00/6782033628) |
 | Oscypek | Polen | Kaasfoto | [Origineel](https://commons.wikimedia.org/wiki/File:Oscypki.jpg) |
