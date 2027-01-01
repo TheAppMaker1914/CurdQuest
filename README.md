@@ -1,13 +1,15 @@
-# CurdQuest — v0.1.0
+# CurdQuest — v0.2.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
-## Installatie op GitHub Pages
-1. Pak de ZIP uit.
-2. Upload de **inhoud** van de uitgepakte map naar de hoofdmap van je repository (index.html moet direct in de hoofdmap staan).
-3. Open Settings → Pages.
-4. Kies bij Build and deployment: Deploy from a branch, branch main, map / (root).
-5. Klik Save. GitHub publiceert een link zodra de site gebouwd is.
+## Updaten op GitHub Pages
+1. Maak voor de zekerheid via Profiel → Back-up downloaden een back-up van je proefgegevens.
+2. Pak de ZIP uit.
+3. Upload de **inhoud** van de uitgepakte map naar de hoofdmap van de bestaande repository. Overschrijf de bestanden met dezelfde naam. De map `assets/cheeses/` en het bestand `data/photos.js` zijn nieuw.
+4. Commit de updates op de main-branch. GitHub Pages publiceert dezelfde website opnieuw.
+5. Vernieuw de pagina (Ctrl+F5 op Windows).
+
+De oorspronkelijke 30 kaas-ID's en de lokale opslagsleutel zijn ongewijzigd. Bestaande gebruikersgegevens blijven behouden zolang dezelfde website-oorsprong en browseropslag gebruikt worden.
 
 ## Testen
 Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python3 -m http.server 8000` en bezoek http://localhost:8000.
@@ -15,15 +17,19 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 ## Structuur
 - index.html: navigatie en basisdocument
 - assets/logo.png: gekozen logo
+- assets/cheeses/: lokale WebP-beelden
 - css/style.css: huisstijl en responsive layout
 - js/config.js: naam, slogan, versie en stabiele lokale opslagsleutel
-- data/cheeses.js: 30 startkazen met stabiele IDs
+- data/cheeses.js: 327 catalogusrecords met 100 Nederlandse en 227 internationale kazen/varianten
+- data/photos.js: fotobestanden en licenties
 - js/storage.js: lokale opslag
 - js/app.js: schermen, beoordelingen, paspoort, verlanglijst, back-up
+- PHOTO-CREDITS.md: volledige afbeeldingsattributies
+- CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
 
-## Eerste versie
-Zoeken en filteren, eigen kaas toevoegen, proefmomenten toevoegen/bewerken/verwijderen, optioneel smaakprofiel, prijs-kwaliteit, opnieuw kopen, verlanglijst, voortgang per land, badges, profiel en JSON-back-up/import.
+## Versie 0.2.0
+Nieuwe kaaskaarten en detailpagina's, zoekfilters (land, melk, soort, catalogustype, proefstatus, foto's), sorteren, paginering, lokale foto's met bronvermelding, rijping/keurmerk/geschiedenis waar vastgelegd en algemene suggesties voor combinaties.
 
-Catalogusgegevens zijn een kleine startset, geen volledige of officieel geverifieerde kaasencyclopedie. Kaasvarianten, producenten, rijpingen en meertaligheid worden later verfijnd.
+Catalogusgegevens zijn een uitgebreide conceptcatalogus, geen volledig individueel geverifieerde kaasencyclopedie. Generieke stijlen en specifieke merk- en rijpingsvarianten worden afzonderlijk weergegeven. Productnamen, melksoorten en beschikbaarheid kunnen veranderen; de productspecificatie en het etiket zijn leidend. Sommige foto's ontbreken. De gegevensbron bij internationale records is een algemene naslagverwijzing, geen bewijs dat elk afzonderlijk veld is geverifieerd.
 
-Lokale opslag is gekoppeld aan browser en website-oorsprong; geen account, online synchronisatie of gedeelde catalogus. Back-up exporteren voordat browsergegevens worden gewist. De appnaam kan via config.js worden gewijzigd; laat storageKey en bestaande kaas-IDs intact. De volgende technische fase is een online database met authenticatie en toegangsregels.
+Lokale opslag is gekoppeld aan browser en website-oorsprong; geen account, online synchronisatie of gedeelde catalogus. Back-up exporteren voordat browsergegevens worden gewist. De appnaam kan via config.js worden gewijzigd; laat storageKey en bestaande kaas-ID's intact.
