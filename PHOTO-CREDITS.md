@@ -1,6 +1,6 @@
 # Fotovermeldingen
 
-CurdQuest bevat 242 foto’s van de 327 catalogusrecords. De foto’s zijn lokaal opgeslagen. De onderstaande gegevens gelden uitsluitend voor de vermelde foto’s. Open Food Facts-productfoto’s tonen verpakkingen; de fotolicentie verleent geen merk- of afzonderlijke rechten op verpakkingsontwerpen. Bij algemene kaassoorten is een voorbeeldproduct of smaakvariant als zodanig gemarkeerd.
+CurdQuest bevat 246 foto’s van de 327 catalogusrecords. De foto’s zijn lokaal opgeslagen. De onderstaande gegevens gelden uitsluitend voor de vermelde foto’s. Open Food Facts-productfoto’s tonen verpakkingen; de fotolicentie verleent geen merk- of afzonderlijke rechten op verpakkingsontwerpen. Bij algemene kaassoorten is een voorbeeldproduct of smaakvariant als zodanig gemarkeerd.
 
 De beelden zijn verkleind en omgezet naar WebP. Bron, maker, licentie en eventuele wijziging zijn ook in de app zichtbaar.
 
@@ -336,6 +336,15 @@ derivative work: Zlerman (talk)
 - [Origineel en volledige informatie (Open Food Facts)](https://world.openfoodfacts.org/product/8710912074922)
 - Wijziging: Verkleind en geconverteerd naar WebP
 
+## Vlaskaas (nl-vlaskaas)
+- Bestand: `assets/cheeses/nl-vlaskaas.webp`
+- Titel: Vlaskaas Tranches
+- Maker: kiliweb (Open Food Facts)
+- Licentie: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Origineel en volledige informatie (Open Food Facts)](https://world.openfoodfacts.org/product/5400141297553)
+- Wijziging: Verkleind en geconverteerd naar WebP
+- Toelichting: Vlaskaas in plakjes (Colruyt).
+
 ## Leerdammer (nl-leerdammer)
 - Bestand: `assets/cheeses/nl-leerdammer.webp`
 - Titel: Leerdammer kaas.jpg
@@ -368,6 +377,15 @@ derivative work: Zlerman (talk)
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Hooidammer_biologische_schapenkaas.JPG)
 - Wijziging: Verkleind en geconverteerd naar WebP
 - Toelichting: Voorbeeld: biologische Nederlandse schapenkaas van Hooidammer; rijping niet bevestigd.
+
+## Bastiaansen geitenbrie (nl-bastiaansen-geitenbrie)
+- Bestand: `assets/cheeses/nl-bastiaansen-geitenbrie.webp`
+- Titel: Mini Geitenbrie
+- Maker: kakao (Open Food Facts)
+- Licentie: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Origineel en volledige informatie (Open Food Facts)](https://world.openfoodfacts.org/product/8714565008037)
+- Wijziging: Gedraaid, verkleind en geconverteerd naar WebP
+- Toelichting: Bastiaansen Mini Geitenbrie.
 
 ## Beemster Jong Belegen 48+ (nl-beemster-jong-belegen-48)
 - Bestand: `assets/cheeses/nl-beemster-jong-belegen-48.webp`
@@ -1456,6 +1474,15 @@ Later versions were uploaded by Iain at en.wikipedia.
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Cheese_limburger_edit.jpg)
 - Wijziging: Verkleind en geconverteerd naar WebP
 
+## Passendale (be-passendale)
+- Bestand: `assets/cheeses/be-passendale.webp`
+- Titel: Passendale classic
+- Maker: goff (Open Food Facts)
+- Licentie: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Origineel en volledige informatie (Open Food Facts)](https://world.openfoodfacts.org/product/5410942104158)
+- Wijziging: Verkleind en geconverteerd naar WebP
+- Toelichting: Passendale Classic.
+
 ## Brusselse kaas (be-brusselse-kaas)
 - Bestand: `assets/cheeses/be-brusselse-kaas.webp`
 - Titel: Brusselse kaas.JPG
@@ -1746,6 +1773,15 @@ Later versions were uploaded by Iain at en.wikipedia.
 - Licentie: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
 - [Origineel en volledige informatie (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Cheese_61_bg_080106.jpg)
 - Wijziging: Verkleind en geconverteerd naar WebP
+
+## Cahill’s Irish Porter Cheddar (ie-cahills-irish-porter-cheddar)
+- Bestand: `assets/cheeses/ie-cahills-irish-porter-cheddar.webp`
+- Titel: Say cheese
+- Maker: Bernt Rostad
+- Licentie: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- [Origineel en volledige informatie (Flickr)](https://www.flickr.com/photos/67975030@N00/6782033628)
+- Wijziging: Uitsnede van de Cahill’s kaas met bijbehorend etiket; verkleind en geconverteerd naar WebP
+- Toelichting: Het etiket identificeert de kaas als Cahill’s Original Porter Cheese.
 
 ## Oscypek (pl-oscypek)
 - Bestand: `assets/cheeses/pl-oscypek.webp`

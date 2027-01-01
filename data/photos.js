@@ -423,6 +423,18 @@ const CHEESE_PHOTOS = {
     "sourceType": "Open Food Facts",
     "kind": "example"
   },
+  "nl-vlaskaas": {
+    "path": "assets/cheeses/nl-vlaskaas.webp",
+    "title": "Vlaskaas Tranches",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/5400141297553",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example",
+    "note": "Vlaskaas in plakjes (Colruyt)."
+  },
   "nl-leerdammer": {
     "path": "assets/cheeses/nl-leerdammer.webp",
     "title": "Leerdammer kaas.jpg",
@@ -465,6 +477,18 @@ const CHEESE_PHOTOS = {
     "sourceType": "Wikimedia Commons",
     "kind": "example",
     "note": "Voorbeeld: biologische Nederlandse schapenkaas van Hooidammer; rijping niet bevestigd."
+  },
+  "nl-bastiaansen-geitenbrie": {
+    "path": "assets/cheeses/nl-bastiaansen-geitenbrie.webp",
+    "title": "Mini Geitenbrie",
+    "author": "kakao (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8714565008037",
+    "modified": "Gedraaid, verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "product",
+    "note": "Bastiaansen Mini Geitenbrie."
   },
   "nl-beemster-jong-belegen-48": {
     "path": "assets/cheeses/nl-beemster-jong-belegen-48.webp",
@@ -1828,6 +1852,18 @@ const CHEESE_PHOTOS = {
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
   },
+  "be-passendale": {
+    "path": "assets/cheeses/be-passendale.webp",
+    "title": "Passendale classic",
+    "author": "goff (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/5410942104158",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example",
+    "note": "Passendale Classic."
+  },
   "be-brusselse-kaas": {
     "path": "assets/cheeses/be-brusselse-kaas.webp",
     "title": "Brusselse kaas.JPG",
@@ -2190,6 +2226,18 @@ const CHEESE_PHOTOS = {
     "source": "https://commons.wikimedia.org/wiki/File:Cheese_61_bg_080106.jpg",
     "modified": "Verkleind en geconverteerd naar WebP",
     "sourceType": "Wikimedia Commons"
+  },
+  "ie-cahills-irish-porter-cheddar": {
+    "path": "assets/cheeses/ie-cahills-irish-porter-cheddar.webp",
+    "title": "Say cheese",
+    "author": "Bernt Rostad",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/67975030@N00/6782033628",
+    "modified": "Uitsnede van de Cahill’s kaas met bijbehorend etiket; verkleind en geconverteerd naar WebP",
+    "sourceType": "Flickr",
+    "kind": "photo",
+    "note": "Het etiket identificeert de kaas als Cahill’s Original Porter Cheese."
   },
   "pl-oscypek": {
     "path": "assets/cheeses/pl-oscypek.webp",
