@@ -1,4 +1,4 @@
-# CurdQuest — v0.13.1
+# CurdQuest — v0.14.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
@@ -45,6 +45,13 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.14.0 — Kaasplankje en privékaas
+- Kaasplankje vervangt Blindproeverij in de navigatie en nieuwe proefdagboeknotities. Kies gewoon (namen en eventuele catalogusfoto zichtbaar) of blind (namen verborgen tot de onthulling). Oude sessies zonder modus blijven blind; bestaande scores en koppelingen blijven ongewijzigd.
+- Kies 2–12 kazen in een vaste of willekeurige volgorde; maximaal 30 sessies. Resultaten tellen pas mee na expliciet bewaren, zonder dubbele overdracht. Een sessie is lokaal en bedoeld voor één proever.
+- Verbeterd eigen-kaasformulier met producent, rijping, regio en optionele HTTPS-bron. Bekende landen krijgen automatisch een landcode. Vergelijkbare namen verschijnen tijdens typen; identieke genormaliseerde namen uit hetzelfde land kunnen niet opnieuw worden toegevoegd. Verschillende varianten blijven mogelijk.
+- Privékazen worden gemarkeerd en alleen lokaal opgeslagen; het openbare catalogusbestand verandert niet. Persoonlijke foto's kunnen via een beoordeling worden toegevoegd. Geen openbare voorstellen of beheerderspaneel totdat de online database er is.
+- De 327 cataloguskazen, 248 foto's, 102 bronfiches en opslagsleutel blijven behouden. Geen online accounts of betaalde diensten.
 
 ## Versie 0.13.1 — individuele kaasfiches
 - Alle 327 kaasfiches tonen alleen gegevens over de betreffende kaas; uitleg per type, keurmerken en algemene korstinformatie staan in het encyclopedieoverzicht.

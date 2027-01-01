@@ -509,3 +509,15 @@
 .blind-save-all p{font-size:13px;margin:5px 0 12px}
 @media(max-width:650px){.blind-hero{padding:18px}.blind-hero-icon{font-size:38px}.blind-teaser{padding:12px;gap:9px}.blind-teaser-icon{width:40px;height:40px;font-size:21px}.blind-teaser h2{font-size:16px}.blind-teaser p{font-size:12px}.blind-teaser .btn{padding:9px;font-size:12px}.blind-result-top img,.blind-photo-placeholder{width:44px;height:44px}.blind-session-row .btn{padding:8px;font-size:12px}.blind-code{width:31px;height:31px;font-size:16px}}
 @media(max-width:385px){.blind-teaser{flex-wrap:wrap}.blind-teaser .btn{width:100%}.blind-result-top{gap:6px}.blind-result-top h3{font-size:14px}.blind-choice .btn{font-size:11px}}
+
+/* Privékazen: herkenbare lokale herkomst en directe duplicaatsuggesties. */
+.private-note{background:#edf3e6;border:1px solid #d5e0cb;padding:13px;border-radius:12px;margin:12px 0}
+.private-note p{font-size:13px;line-height:1.5;margin:5px 0 0}
+.private-chip{background:#e8efdf;color:var(--green)}
+#add-matches:not(:empty){border:1px solid var(--line);border-radius:10px;padding:12px;margin:5px 0 10px;background:#fff9e7}
+#add-matches p{font-size:12px;margin:5px 0}
+.custom-match{display:flex;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--line)}
+.custom-match .grow{min-width:0;overflow-wrap:anywhere}
+.custom-match small{display:block;color:var(--muted);font-size:12px}
+.custom-match .btn{flex:none}
+.blind-sample .large-art{max-height:210px;margin:12px 0}
