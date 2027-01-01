@@ -22,7 +22,14 @@ assert.equal(run("CHEESES.filter(c=>c.countryCode==='NL').length"),100);
 assert.equal(run("new Set(CHEESES.map(c=>c.countryCode)).size"),29);
 assert.equal(run("new Set(CHEESES.map(c=>c.id)).size"),327);
 assert.equal(run("CHEESES.every(c=>WORLD_MAP_DATA.some(r=>r[0]===c.countryCode))"),true);
-assert.equal(run("Object.keys(CHEESE_PHOTOS).length"),29);
+assert.equal(run("Object.keys(CHEESE_PHOTOS).length"),212);
+for(const [id,p] of Object.entries(run("CHEESE_PHOTOS"))){
+  assert(run("CHEESES.some(c=>c.id==="+JSON.stringify(id)+")"));
+  assert(fs.existsSync(path.join(root,p.path)));
+  for(const key of ["title","author","license","licenseUrl","source","modified"])assert(p[key],id+" "+key);
+}
+assert(run("cheeseVisual(CHEESES.find(c=>c.id==='nl-goudse-kaas-jong')).includes('Voorbeeldproduct')"));
+assert(run("photoCredit(CHEESES.find(c=>c.id==='nl-beemster-jong-48')).includes('Productfoto')"));
 assert.equal(run("avg('nl-gouda')"),"4.5");
 assert(run("profile().includes('Eerder beoordeeld')"));
 assert(run("validBackup(JSON.parse(JSON.stringify(state())))"));

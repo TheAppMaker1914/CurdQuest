@@ -1,139 +1,4 @@
 const CHEESE_PHOTOS = {
-  "nl-leiden": {
-    "path": "assets/cheeses/nl-leiden.webp",
-    "title": "Leyden cheese AvL.jpg",
-    "author": "AlexanderVanLoon",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Leyden_cheese_AvL.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "nl-maasdam": {
-    "path": "assets/cheeses/nl-maasdam.webp",
-    "title": "Maasdam-cheese.jpg",
-    "author": "Arz",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Maasdam-cheese.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "fr-reb": {
-    "path": "assets/cheeses/fr-reb.webp",
-    "title": "Reblochon AOC.jpg",
-    "author": "Myrabella",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Reblochon_AOC.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "it-gorg": {
-    "path": "assets/cheeses/it-gorg.webp",
-    "title": "A Gongonzola from Baci.jpg",
-    "author": "Peachyeung316",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:A_Gongonzola_from_Baci.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "it-bur": {
-    "path": "assets/cheeses/it-bur.webp",
-    "title": "Burrata2.jpg",
-    "author": "Popo le Chien",
-    "license": "CC0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Burrata2.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "ch-emm": {
-    "path": "assets/cheeses/ch-emm.webp",
-    "title": "Emmentaler Premier Cru.jpg",
-    "author": "Manuel2",
-    "license": "CC BY-SA 2.0 de",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Emmentaler_Premier_Cru.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "fr-beaufort": {
-    "path": "assets/cheeses/fr-beaufort.webp",
-    "title": "Beaufort.jpg",
-    "author": "Zubro",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Beaufort.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "fr-crottin-de-chavignol": {
-    "path": "assets/cheeses/fr-crottin-de-chavignol.webp",
-    "title": "Crottin 02.jpg",
-    "author": "Coyau",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Crottin_02.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "fr-maroilles": {
-    "path": "assets/cheeses/fr-maroilles.webp",
-    "title": "WikiCheese - Maroilles - 20150619 - 001.jpg",
-    "author": "Coyau",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:WikiCheese_-_Maroilles_-_20150619_-_001.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "it-taleggio": {
-    "path": "assets/cheeses/it-taleggio.webp",
-    "title": "Taleggio vecchia lavorazione (3323694182).jpg",
-    "author": "F. D. Richards from Clinton, MI",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Taleggio_vecchia_lavorazione_(3323694182).jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "es-torta-del-casar": {
-    "path": "assets/cheeses/es-torta-del-casar.webp",
-    "title": "Torta del Casar.jpg",
-    "author": "MollySVH",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Torta_del_Casar.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "no-jarlsberg": {
-    "path": "assets/cheeses/no-jarlsberg.webp",
-    "title": "Jarlsberg cheese.jpg",
-    "author": "Holly Cheng",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Jarlsberg_cheese.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "gr-manouri": {
-    "path": "assets/cheeses/gr-manouri.webp",
-    "title": "Manouri.jpg",
-    "author": "Antonio Fajardo i López",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Manouri.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "pt-queijo-de-azeitao": {
-    "path": "assets/cheeses/pt-queijo-de-azeitao.webp",
-    "title": "Queijo de Azeitão.jpg",
-    "author": "Adriao",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Queijo_de_Azeit%C3%A3o.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "ge-sulguni": {
-    "path": "assets/cheeses/ge-sulguni.webp",
-    "title": "Sulguni slice.JPG",
-    "author": "Jonathan Cardy",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sulguni_slice.JPG",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
   "nl-gouda": {
     "path": "assets/cheeses/nl-gouda.webp",
     "title": "Gouda cheese slices.jpg",
@@ -141,16 +6,8 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Gouda_cheese_slices.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
-  },
-  "fr-roq": {
-    "path": "assets/cheeses/fr-roq.webp",
-    "title": "Roquefort closeup.jpg",
-    "author": "Chris Waits",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Roquefort_closeup.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "nl-edam": {
     "path": "assets/cheeses/nl-edam.webp",
@@ -159,7 +16,39 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:SmallEdamCheese.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "nl-leiden": {
+    "path": "assets/cheeses/nl-leiden.webp",
+    "title": "Leyden cheese AvL.jpg",
+    "author": "AlexanderVanLoon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leyden_cheese_AvL.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "nl-maasdam": {
+    "path": "assets/cheeses/nl-maasdam.webp",
+    "title": "Maasdam-cheese.jpg",
+    "author": "Arz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maasdam-cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "nl-fries": {
+    "path": "assets/cheeses/nl-fries.webp",
+    "title": "Belegen nagelkaas en belegen boerenkaas.jpg",
+    "author": "Takeaway",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Belegen_nagelkaas_en_belegen_boerenkaas.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "De nagelkaas ligt vooraan; achteraan ligt boerenkaas."
   },
   "fr-brie": {
     "path": "assets/cheeses/fr-brie.webp",
@@ -168,7 +57,8 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Brie_01.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "fr-cam": {
     "path": "assets/cheeses/fr-cam.webp",
@@ -177,7 +67,8 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Camembert_de_Normandie_(AOP)_11.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "fr-comte": {
     "path": "assets/cheeses/fr-comte.webp",
@@ -186,7 +77,28 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Comte_AOP.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-roq": {
+    "path": "assets/cheeses/fr-roq.webp",
+    "title": "Roquefort closeup.jpg",
+    "author": "Chris Waits",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roquefort_closeup.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-reb": {
+    "path": "assets/cheeses/fr-reb.webp",
+    "title": "Reblochon AOC.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Reblochon_AOC.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "it-parm": {
     "path": "assets/cheeses/it-parm.webp",
@@ -195,7 +107,28 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Parmigiano_Reggiano,_Italien,_Europ%C3%A4ische_Union.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-gorg": {
+    "path": "assets/cheeses/it-gorg.webp",
+    "title": "A Gongonzola from Baci.jpg",
+    "author": "Peachyeung316",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Gongonzola_from_Baci.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-pec": {
+    "path": "assets/cheeses/it-pec.webp",
+    "title": "Pecorino romano cheese.jpg",
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pecorino_romano_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "it-moz": {
     "path": "assets/cheeses/it-moz.webp",
@@ -204,7 +137,18 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Mozzarella_di_bufala3.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-bur": {
+    "path": "assets/cheeses/it-bur.webp",
+    "title": "Burrata2.jpg",
+    "author": "Popo le Chien",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Burrata2.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "ch-gru": {
     "path": "assets/cheeses/ch-gru.webp",
@@ -213,7 +157,28 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Gruyere_alpage_th_wa.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ch-emm": {
+    "path": "assets/cheeses/ch-emm.webp",
+    "title": "Emmentaler Premier Cru.jpg",
+    "author": "Manuel2",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Emmentaler_Premier_Cru.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ch-app": {
+    "path": "assets/cheeses/ch-app.webp",
+    "title": "Appenzeller (cheese).jpg",
+    "author": "PDPhoto.org",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Appenzeller_(cheese).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "gb-ched": {
     "path": "assets/cheeses/gb-ched.webp",
@@ -222,7 +187,8 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Somerset-Cheddar.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "gb-stil": {
     "path": "assets/cheeses/gb-stil.webp",
@@ -231,7 +197,8 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Blue_Stilton_01.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "es-man": {
     "path": "assets/cheeses/es-man.webp",
@@ -240,7 +207,8 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Queso_Manchego._Inauguraci%C3%B3n_del_38%C2%BA_Sal%C3%B3n_Gourmets_(cropped).jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "es-cab": {
     "path": "assets/cheeses/es-cab.webp",
@@ -249,7 +217,8 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cabrales.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   },
   "gr-feta": {
     "path": "assets/cheeses/gr-feta.webp",
@@ -258,6 +227,1915 @@ const CHEESE_PHOTOS = {
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Feta_Cheese.jpg",
-    "modified": "Verkleind en geconverteerd naar WebP"
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "cy-hall": {
+    "path": "assets/cheeses/cy-hall.webp",
+    "title": "Halloumislice zoom.jpg",
+    "author": "Halloumislicefresh.jpg: J.P.Lon\nderivative work: Zlerman (talk)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Halloumislice_zoom.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "no-brun": {
+    "path": "assets/cheeses/no-brun.webp",
+    "title": "Brunost - Brown cheese.jpg",
+    "author": "color line",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brunost_-_Brown_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "de-all": {
+    "path": "assets/cheeses/de-all.webp",
+    "title": "Allgaeuer Bergkaese - 2014-11-28 (1).jpg",
+    "author": "Tsungam",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Allgaeuer_Bergkaese_-_2014-11-28_(1).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "nl-goudse-kaas-jong": {
+    "path": "assets/cheeses/nl-goudse-kaas-jong.webp",
+    "title": "Goudse Kaas 48+ Jong Stuk",
+    "author": "municorn-calorie-counter-app (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8710477001258",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "nl-goudse-kaas-jong-belegen": {
+    "path": "assets/cheeses/nl-goudse-kaas-jong-belegen.webp",
+    "title": "Goudse Jong Belegen Kaas 48+",
+    "author": "org-database-sciensano (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8718907845175",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "nl-goudse-kaas-belegen": {
+    "path": "assets/cheeses/nl-goudse-kaas-belegen.webp",
+    "title": "Goudse BELEGEN",
+    "author": "org-database-sciensano (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8718907845199",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "nl-goudse-kaas-extra-belegen": {
+    "path": "assets/cheeses/nl-goudse-kaas-extra-belegen.webp",
+    "title": "Goudse 48+ Extra Belegen",
+    "author": "macrofactor (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/2305621905245",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "nl-goudse-kaas-oud": {
+    "path": "assets/cheeses/nl-goudse-kaas-oud.webp",
+    "title": "Goudse kaas, oud, 48+, minimaal 52 weken gerijpt, stuk",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/4056489105299",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "nl-goudse-kaas-overjarig": {
+    "path": "assets/cheeses/nl-goudse-kaas-overjarig.webp",
+    "title": "Goudse kaas 48+ overjarig",
+    "author": "barri (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/4068428048246",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "nl-noord-hollandse-gouda": {
+    "path": "assets/cheeses/nl-noord-hollandse-gouda.webp",
+    "title": "Noord-Hollandse Goudaa 48+ Overjarig",
+    "author": "rondie (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8717389470738",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "nl-gouda-holland": {
+    "path": "assets/cheeses/nl-gouda-holland.webp",
+    "title": "Gouda Holland Kaas 48+ Jong Belegen",
+    "author": "bodysupport (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/4065019034039",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "example"
+  },
+  "nl-leerdammer": {
+    "path": "assets/cheeses/nl-leerdammer.webp",
+    "title": "Leerdammer kaas.jpg",
+    "author": "M.Minderhoud",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Leerdammer_kaas.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "nl-rotterdamsche-oude": {
+    "path": "assets/cheeses/nl-rotterdamsche-oude.webp",
+    "title": "De Rotterdamsche Oude Kaas",
+    "author": "barri (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8717389380525",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "product"
+  },
+  "nl-old-amsterdam": {
+    "path": "assets/cheeses/nl-old-amsterdam.webp",
+    "title": "Whole rounds of Old Amsterdam.jpg",
+    "author": "Alistair from Montreal, Canada",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Whole_rounds_of_Old_Amsterdam.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "nl-beemster-jong-belegen-48": {
+    "path": "assets/cheeses/nl-beemster-jong-belegen-48.webp",
+    "title": "Jong belgen kaas",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/06219604",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "product"
+  },
+  "nl-beemster-jong-48": {
+    "path": "assets/cheeses/nl-beemster-jong-48.webp",
+    "title": "Beemster jonge kaas",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8712243041888",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "product"
+  },
+  "nl-beemster-extra-oud-48": {
+    "path": "assets/cheeses/nl-beemster-extra-oud-48.webp",
+    "title": "Beenster Extra Oud",
+    "author": "smoothie-app (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8712243042144",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "product"
+  },
+  "nl-henri-willig-baby-biologische-jersey": {
+    "path": "assets/cheeses/nl-henri-willig-baby-biologische-jersey.webp",
+    "title": "Organic Jersey",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8711258018496",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "product"
+  },
+  "nl-henri-willig-gerookte-koekaas-met-kruiden": {
+    "path": "assets/cheeses/nl-henri-willig-gerookte-koekaas-met-kruiden.webp",
+    "title": "Geräucherter Käse Kräuter",
+    "author": "kiliweb (Open Food Facts)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://world.openfoodfacts.org/product/8711258000385",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Open Food Facts",
+    "kind": "product"
+  },
+  "fr-brie-de-melun": {
+    "path": "assets/cheeses/fr-brie-de-melun.webp",
+    "title": "Wikicheese - Brie de Melun - 20150515 - 015.jpg",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikicheese_-_Brie_de_Melun_-_20150515_-_015.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-epoisses": {
+    "path": "assets/cheeses/fr-epoisses.webp",
+    "title": "Époisses de Bourgogne.jpg",
+    "author": "Sominsky at English Wikipedia",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%89poisses_de_Bourgogne.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-munster": {
+    "path": "assets/cheeses/fr-munster.webp",
+    "title": "Munster.jpg",
+    "author": "Zubro",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Munster.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-livarot": {
+    "path": "assets/cheeses/fr-livarot.webp",
+    "title": "Livarot (fromage) 02.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Livarot_(fromage)_02.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-pont-leveque": {
+    "path": "assets/cheeses/fr-pont-leveque.webp",
+    "title": "Pont-l'Évêque 02.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pont-l%27%C3%89v%C3%AAque_02.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-neufchatel": {
+    "path": "assets/cheeses/fr-neufchatel.webp",
+    "title": "Cœurs de Neufchâtel 02.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:C%C5%93urs_de_Neufch%C3%A2tel_02.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-saint-nectaire": {
+    "path": "assets/cheeses/fr-saint-nectaire.webp",
+    "title": "Saint-Nectaire.jpg",
+    "author": "Homer Ectus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-Nectaire.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-cantal": {
+    "path": "assets/cheeses/fr-cantal.webp",
+    "title": "Cantal 03.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cantal_03.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-salers": {
+    "path": "assets/cheeses/fr-salers.webp",
+    "title": "Salers (fromage) 01.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salers_(fromage)_01.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-bleu-dauvergne": {
+    "path": "assets/cheeses/fr-bleu-dauvergne.webp",
+    "title": "Bleu d'Auvergne cheese.jpg",
+    "author": "PDPhoto.org",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bleu_d%27Auvergne_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-fourme-dambert": {
+    "path": "assets/cheeses/fr-fourme-dambert.webp",
+    "title": "Fourme d'Ambert.JPG",
+    "author": "Véronique PAGNIER",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fourme_d%27Ambert.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-fourme-de-montbrison": {
+    "path": "assets/cheeses/fr-fourme-de-montbrison.webp",
+    "title": "Wikicheese - Fourme de Montbrison - 20151024 - 001.jpg",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikicheese_-_Fourme_de_Montbrison_-_20151024_-_001.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-bleu-de-gex": {
+    "path": "assets/cheeses/fr-bleu-de-gex.webp",
+    "title": "Bleu de Gex.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bleu_de_Gex.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-bleu-du-vercors-sassenage": {
+    "path": "assets/cheeses/fr-bleu-du-vercors-sassenage.webp",
+    "title": "Bleu du Vercors - coupé - juil 2019.jpg",
+    "author": "Sebleouf",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bleu_du_Vercors_-_coup%C3%A9_-_juil_2019.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-tomme-de-savoie": {
+    "path": "assets/cheeses/fr-tomme-de-savoie.webp",
+    "title": "WikiCheese - Tomme de Savoie - 20150619 - 002.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WikiCheese_-_Tomme_de_Savoie_-_20150619_-_002.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-beaufort": {
+    "path": "assets/cheeses/fr-beaufort.webp",
+    "title": "Beaufort.jpg",
+    "author": "Zubro",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beaufort.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-abondance": {
+    "path": "assets/cheeses/fr-abondance.webp",
+    "title": "Meules d'abondance (cropped).jpg",
+    "author": "Frédérique Voisin-Demery from Grenoble, France",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meules_d%27abondance_(cropped).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-morbier": {
+    "path": "assets/cheeses/fr-morbier.webp",
+    "title": "Morbier (fromage) 01.jpg",
+    "author": "Pierre-Yves Beaudouin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Morbier_(fromage)_01.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-mont-dor": {
+    "path": "assets/cheeses/fr-mont-dor.webp",
+    "title": "Vacherin du haut Doubs.jpg",
+    "author": "Zubro",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Vacherin_du_haut_Doubs.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-ossau-iraty": {
+    "path": "assets/cheeses/fr-ossau-iraty.webp",
+    "title": "Ossau-Iraty.jpg",
+    "author": "Kubigula",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ossau-Iraty.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-banon": {
+    "path": "assets/cheeses/fr-banon.webp",
+    "title": "Banon.JPG",
+    "author": "Abujoy",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Banon.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-pelardon": {
+    "path": "assets/cheeses/fr-pelardon.webp",
+    "title": "Pelardon.jpg",
+    "author": "Robin Lacassin RobinL \n\nOriginal uploader was RobinL at fr.wikipedia",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Pelardon.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-picodon": {
+    "path": "assets/cheeses/fr-picodon.webp",
+    "title": "Wikicheese - Picodon - 20150417 - 003.jpg",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikicheese_-_Picodon_-_20150417_-_003.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-crottin-de-chavignol": {
+    "path": "assets/cheeses/fr-crottin-de-chavignol.webp",
+    "title": "Crottin 02.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crottin_02.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-sainte-maure-de-touraine": {
+    "path": "assets/cheeses/fr-sainte-maure-de-touraine.webp",
+    "title": "Sainte-Maure de touraine 04.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sainte-Maure_de_touraine_04.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-valencay": {
+    "path": "assets/cheeses/fr-valencay.webp",
+    "title": "Valençay 04.jpg",
+    "author": "Pierre-Yves Beaudouin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Valen%C3%A7ay_04.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-selles-sur-cher": {
+    "path": "assets/cheeses/fr-selles-sur-cher.webp",
+    "title": "Selles-sur-cher 1.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Selles-sur-cher_1.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-chabichou-du-poitou": {
+    "path": "assets/cheeses/fr-chabichou-du-poitou.webp",
+    "title": "Chabichou du Poitou 04.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chabichou_du_Poitou_04.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-rocamadour": {
+    "path": "assets/cheeses/fr-rocamadour.webp",
+    "title": "Rocamadour AOC.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rocamadour_AOC.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-pouligny-saint-pierre": {
+    "path": "assets/cheeses/fr-pouligny-saint-pierre.webp",
+    "title": "Pouligny-saint-pierre (fromage) 03.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pouligny-saint-pierre_(fromage)_03.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-maconnais": {
+    "path": "assets/cheeses/fr-maconnais.webp",
+    "title": "Wikicheese - Mâconnais - 20150417 - 001.jpg",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikicheese_-_M%C3%A2connais_-_20150417_-_001.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-charolais": {
+    "path": "assets/cheeses/fr-charolais.webp",
+    "title": "Fromage charolais.jpg",
+    "author": "Jackydarne",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fromage_charolais.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-maroilles": {
+    "path": "assets/cheeses/fr-maroilles.webp",
+    "title": "WikiCheese - Maroilles - 20150619 - 001.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WikiCheese_-_Maroilles_-_20150619_-_001.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-langres": {
+    "path": "assets/cheeses/fr-langres.webp",
+    "title": "Langres fromage AOP coupe.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Langres_fromage_AOP_coupe.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-chaource": {
+    "path": "assets/cheeses/fr-chaource.webp",
+    "title": "Chaource (fromage) 01.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaource_(fromage)_01.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-saint-marcellin": {
+    "path": "assets/cheeses/fr-saint-marcellin.webp",
+    "title": "Wikicheese - Saint-marcellin - 20150417 - 010.jpg",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikicheese_-_Saint-marcellin_-_20150417_-_010.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-saint-felicien": {
+    "path": "assets/cheeses/fr-saint-felicien.webp",
+    "title": "Saint-Félicien 02.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-F%C3%A9licien_02.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-laguiole": {
+    "path": "assets/cheeses/fr-laguiole.webp",
+    "title": "Laguiole (cheese).jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laguiole_(cheese).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fr-boursin": {
+    "path": "assets/cheeses/fr-boursin.webp",
+    "title": "Boursin.jpg",
+    "author": "M.Minderhoud",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Boursin.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-grana-padano": {
+    "path": "assets/cheeses/it-grana-padano.webp",
+    "title": "Grana Padano DOP Riserva.jpg",
+    "author": "Claudia Castaldi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grana_Padano_DOP_Riserva.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-asiago": {
+    "path": "assets/cheeses/it-asiago.webp",
+    "title": "Asiago cheese 1.jpg",
+    "author": "Shabicht",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Asiago_cheese_1.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-taleggio": {
+    "path": "assets/cheeses/it-taleggio.webp",
+    "title": "Taleggio vecchia lavorazione (3323694182).jpg",
+    "author": "F. D. Richards from Clinton, MI",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taleggio_vecchia_lavorazione_(3323694182).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-fontina": {
+    "path": "assets/cheeses/it-fontina.webp",
+    "title": "Fontina DOP.jpg",
+    "author": "Luigi Chiesa",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fontina_DOP.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-provolone-valpadana": {
+    "path": "assets/cheeses/it-provolone-valpadana.webp",
+    "title": "Provolone watermelon shape.jpg",
+    "author": "like the grand canyon",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Provolone_watermelon_shape.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-scamorza": {
+    "path": "assets/cheeses/it-scamorza.webp",
+    "title": "Scamorza chez un fromager.jpg",
+    "author": "Thomon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scamorza_chez_un_fromager.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-ricotta": {
+    "path": "assets/cheeses/it-ricotta.webp",
+    "title": "Ricotta fresca.jpg",
+    "author": "it:Lasagnolo9",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ricotta_fresca.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-ricotta-salata": {
+    "path": "assets/cheeses/it-ricotta-salata.webp",
+    "title": "Ricotta salata al mercato di Siracusa.jpg",
+    "author": "Joy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ricotta_salata_al_mercato_di_Siracusa.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-mascarpone": {
+    "path": "assets/cheeses/it-mascarpone.webp",
+    "title": "Mascarpone 4.png",
+    "author": "Brodolò1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mascarpone_4.png",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-robiola-di-roccaverano": {
+    "path": "assets/cheeses/it-robiola-di-roccaverano.webp",
+    "title": "Robiolaconsorzio.jpg",
+    "author": "Consorzio di tutela formaggio Robiola di Roccaverano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Robiolaconsorzio.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-castelmagno": {
+    "path": "assets/cheeses/it-castelmagno.webp",
+    "title": "Castelmagno (formaggio).jpg",
+    "author": "Marco Plassio",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Castelmagno_(formaggio).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-bra": {
+    "path": "assets/cheeses/it-bra.webp",
+    "title": "Bra Duro cheese.jpg",
+    "author": "F. D. Richards from Clinton, MI",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bra_Duro_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-toma-piemontese": {
+    "path": "assets/cheeses/it-toma-piemontese.webp",
+    "title": "Toma Piemontese DOP.jpg",
+    "author": "Yozh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toma_Piemontese_DOP.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-raschera": {
+    "path": "assets/cheeses/it-raschera.webp",
+    "title": "Raschera DOP.jpg",
+    "author": "Yozh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raschera_DOP.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-murazzano": {
+    "path": "assets/cheeses/it-murazzano.webp",
+    "title": "Murazzano DOP (formaggio).jpg",
+    "author": "Rollopack",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Murazzano_DOP_(formaggio).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-pecorino-toscano": {
+    "path": "assets/cheeses/it-pecorino-toscano.webp",
+    "title": "Pecorino Toscano DOP.JPG",
+    "author": "Bijltjespad",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pecorino_Toscano_DOP.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-pecorino-sardo": {
+    "path": "assets/cheeses/it-pecorino-sardo.webp",
+    "title": "Pecorino Sardo Cheese.jpg",
+    "author": "The original uploader was Frankie816 at English Wikipedia.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pecorino_Sardo_Cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-fiore-sardo": {
+    "path": "assets/cheeses/it-fiore-sardo.webp",
+    "title": "Fiore Sardo DOP chunk.jpg",
+    "author": "Yozh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fiore_Sardo_DOP_chunk.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-pecorino-siciliano": {
+    "path": "assets/cheeses/it-pecorino-siciliano.webp",
+    "title": "Pecorino siciliano DOP 6.jpg",
+    "author": "HaguardDuNord",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pecorino_siciliano_DOP_6.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-piacentinu-ennese": {
+    "path": "assets/cheeses/it-piacentinu-ennese.webp",
+    "title": "Tranche de Piacentinu ennese.jpg",
+    "author": "HaguardDuNord",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tranche_de_Piacentinu_ennese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-ragusano": {
+    "path": "assets/cheeses/it-ragusano.webp",
+    "title": "Ragusano Cheese.jpg",
+    "author": "Popaitaly",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ragusano_Cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-vastedda-della-valle-del-belice": {
+    "path": "assets/cheeses/it-vastedda-della-valle-del-belice.webp",
+    "title": "Vastedda.jpg",
+    "author": "Lele1989",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vastedda.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-caciotta": {
+    "path": "assets/cheeses/it-caciotta.webp",
+    "title": "Caciotte syracuse.png",
+    "author": "G. Dall'Orto.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caciotte_syracuse.png",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-squacquerone-di-romagna": {
+    "path": "assets/cheeses/it-squacquerone-di-romagna.webp",
+    "title": "Squacquerone Romagnolo 1.jpg",
+    "author": "WILO-MA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Squacquerone_Romagnolo_1.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-montasio": {
+    "path": "assets/cheeses/it-montasio.webp",
+    "title": "Montasio 01.jpg",
+    "author": "Shabicht",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Montasio_01.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-bitto": {
+    "path": "assets/cheeses/it-bitto.webp",
+    "title": "Bitto DOP.jpg",
+    "author": "Distretto Agroalimentare di Qualità della Valtellina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bitto_DOP.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-valtellina-casera": {
+    "path": "assets/cheeses/it-valtellina-casera.webp",
+    "title": "Valtellina Casera DOP.jpg",
+    "author": "Distretto Agroalimentare di Qualità della Valtellina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Valtellina_Casera_DOP.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-bagoss": {
+    "path": "assets/cheeses/it-bagoss.webp",
+    "title": "Bagoss.jpg",
+    "author": "Sistoiv",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bagoss.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-puzzone-di-moena": {
+    "path": "assets/cheeses/it-puzzone-di-moena.webp",
+    "title": "Puzzone di Moena (32843526186).jpg",
+    "author": "Ferruccio Zanone from Biella, Italia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Puzzone_di_Moena_(32843526186).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-stelvio": {
+    "path": "assets/cheeses/it-stelvio.webp",
+    "title": "Formaggio Stelvio.jpg",
+    "author": "MatthewGhera",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Formaggio_Stelvio.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-stracchino": {
+    "path": "assets/cheeses/it-stracchino.webp",
+    "title": "Stracchino'.jpg",
+    "author": "Cvezzoli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stracchino%27.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "it-stracciatella-di-bufala": {
+    "path": "assets/cheeses/it-stracciatella-di-bufala.webp",
+    "title": "Stracciatella formaggio fresco 2.jpg",
+    "author": "Florixc (original version) ; Off-shell (reprocessed version)",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Stracciatella_formaggio_fresco_2.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-idiazabal": {
+    "path": "assets/cheeses/es-idiazabal.webp",
+    "title": "Idiazabal2.jpg",
+    "author": "No machine-readable author provided. Ardo Beltz assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Idiazabal2.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-roncal": {
+    "path": "assets/cheeses/es-roncal.webp",
+    "title": "Queso roncal.jpg",
+    "author": "No machine-readable author provided. Ardo Beltz assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_roncal.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-mahon-menorca": {
+    "path": "assets/cheeses/es-mahon-menorca.webp",
+    "title": "Mahon Cheese.JPG",
+    "author": "Asphaltbuffet",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahon_Cheese.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-tetilla": {
+    "path": "assets/cheeses/es-tetilla.webp",
+    "title": "Queso tetilla entre otros.jpg",
+    "author": "Ardo Beltz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_tetilla_entre_otros.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-san-simon-da-costa": {
+    "path": "assets/cheeses/es-san-simon-da-costa.webp",
+    "title": "Queso San Simón Da costa.jpg",
+    "author": "Tamorlan",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_San_Sim%C3%B3n_Da_costa.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-arzua-ulloa": {
+    "path": "assets/cheeses/es-arzua-ulloa.webp",
+    "title": "Arzúa-Ulloa on display.jpg",
+    "author": "Xoan Arco da Vella",
+    "license": "CC BY-SA 3.0 es",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Arz%C3%BAa-Ulloa_on_display.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-cebreiro": {
+    "path": "assets/cheeses/es-cebreiro.webp",
+    "title": "Queso-cebreiro.jpg",
+    "author": "D.O.P. Cebreiro",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso-cebreiro.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-queso-de-valdeon": {
+    "path": "assets/cheeses/es-queso-de-valdeon.webp",
+    "title": "Queso de Valdeón (León).jpg",
+    "author": "Tamorlan",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_de_Valde%C3%B3n_(Le%C3%B3n).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-picon-bejes-tresviso": {
+    "path": "assets/cheeses/es-picon-bejes-tresviso.webp",
+    "title": "Picón Bejes-Tresviso cheese.jpg",
+    "author": "Mumumío",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pic%C3%B3n_Bejes-Tresviso_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-gamonedo": {
+    "path": "assets/cheeses/es-gamonedo.webp",
+    "title": "Gamonedo b.JPG",
+    "author": "Jrfdiaz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gamonedo_b.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-casin": {
+    "path": "assets/cheeses/es-casin.webp",
+    "title": "Queso casín.jpg",
+    "author": "Monchu Calvo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_cas%C3%ADn.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-torta-del-casar": {
+    "path": "assets/cheeses/es-torta-del-casar.webp",
+    "title": "Torta del Casar.jpg",
+    "author": "MollySVH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Torta_del_Casar.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-queso-de-la-serena": {
+    "path": "assets/cheeses/es-queso-de-la-serena.webp",
+    "title": "Queso La Serena.PNG",
+    "author": "No machine-readable author provided. Seges~commonswiki assumed (based on copyright claims).",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_La_Serena.PNG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-ibores": {
+    "path": "assets/cheeses/es-ibores.webp",
+    "title": "Queso ibores.jpg",
+    "author": "No machine-readable author provided. Ardo Beltz assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_ibores.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-majorero": {
+    "path": "assets/cheeses/es-majorero.webp",
+    "title": "Queso Majorero en el Club del Queso de Mumumío de Diciembre 2011.jpg",
+    "author": "Mumumío (www.mumumío.com)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_Majorero_en_el_Club_del_Queso_de_Mumum%C3%ADo_de_Diciembre_2011.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-palmero": {
+    "path": "assets/cheeses/es-palmero.webp",
+    "title": "Queso Palmero.jpg",
+    "author": "CRDOP Queso Palmero",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_Palmero.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-flor-de-guia": {
+    "path": "assets/cheeses/es-flor-de-guia.webp",
+    "title": "Queso de flor.jpg",
+    "author": "Sergio Gil (http://www.lacoctelera.com/yeyo)",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_de_flor.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-murcia-al-vino": {
+    "path": "assets/cheeses/es-murcia-al-vino.webp",
+    "title": "Queso-vino-Murcia.jpg",
+    "author": "Shalbat",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso-vino-Murcia.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "es-garrotxa": {
+    "path": "assets/cheeses/es-garrotxa.webp",
+    "title": "Formatge Garrotxa (2435282542) (cropped).jpg",
+    "author": "Jennifer Woodard Maderazo from Barcelona, Spain",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Formatge_Garrotxa_(2435282542)_(cropped).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-red-leicester": {
+    "path": "assets/cheeses/gb-red-leicester.webp",
+    "title": "Red Leicester.jpg",
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Leicester.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-cheshire": {
+    "path": "assets/cheeses/gb-cheshire.webp",
+    "title": "Cheshire Cheese.jpg",
+    "author": "The original uploader was Y6y6y6 at English Wikipedia.\n\nLater versions were uploaded by Iain at en.wikipedia.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheshire_Cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-wensleydale": {
+    "path": "assets/cheeses/gb-wensleydale.webp",
+    "title": "Wensleydale cheese 2.jpg",
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Wensleydale_cheese_2.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-double-gloucester": {
+    "path": "assets/cheeses/gb-double-gloucester.webp",
+    "title": "Double Gloucester cheese.jpg",
+    "author": "Adriao",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Double_Gloucester_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-lancashire": {
+    "path": "assets/cheeses/gb-lancashire.webp",
+    "title": "Lancashire cheese.jpg",
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lancashire_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-caerphilly": {
+    "path": "assets/cheeses/gb-caerphilly.webp",
+    "title": "Caerphilly cheese.jpg",
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Caerphilly_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-dunlop": {
+    "path": "assets/cheeses/gb-dunlop.webp",
+    "title": "Ayrshire's Dunlop Cheese.JPG",
+    "author": "Rosser1954 Roger Griffith",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayrshire%27s_Dunlop_Cheese.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-cornish-yarg": {
+    "path": "assets/cheeses/gb-cornish-yarg.webp",
+    "title": "Wild Garlic Yarg.jpg",
+    "author": "Tristan Ferne from UK",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wild_Garlic_Yarg.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: Wild Garlic Yarg."
+  },
+  "gb-stinking-bishop": {
+    "path": "assets/cheeses/gb-stinking-bishop.webp",
+    "title": "A slice of Stinking Bishop cheese.jpg",
+    "author": "Gilgongo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_slice_of_Stinking_Bishop_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-shropshire-blue": {
+    "path": "assets/cheeses/gb-shropshire-blue.webp",
+    "title": "Shropshire Blue.jpg",
+    "author": "The original uploader was Y6y6y6 at English Wikipedia.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Shropshire_Blue.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gb-dorset-blue-vinny": {
+    "path": "assets/cheeses/gb-dorset-blue-vinny.webp",
+    "title": "Dorset Blue Vinney cheese.jpg",
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dorset_Blue_Vinney_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ch-sbrinz": {
+    "path": "assets/cheeses/ch-sbrinz.webp",
+    "title": "SbrinzAOC.jpg",
+    "author": "Ulled",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SbrinzAOC.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ch-tete-de-moine": {
+    "path": "assets/cheeses/ch-tete-de-moine.webp",
+    "title": "2008-02-22TetedeMoine03.jpg",
+    "author": "Wildfeuer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-02-22TetedeMoine03.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ch-vacherin-fribourgeois": {
+    "path": "assets/cheeses/ch-vacherin-fribourgeois.webp",
+    "title": "Rolf Beeler Vacherin Fribourgeois.png",
+    "author": "Tombat24",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolf_Beeler_Vacherin_Fribourgeois.png",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ch-vacherin-mont-dor": {
+    "path": "assets/cheeses/ch-vacherin-mont-dor.webp",
+    "title": "Vacherin Mont d'Or.jpg",
+    "author": "ja:User:NEON / User:NEON_ja",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vacherin_Mont_d%27Or.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ch-raclette-du-valais": {
+    "path": "assets/cheeses/ch-raclette-du-valais.webp",
+    "title": "Walliser teller.jpg",
+    "author": "Adrian Michael",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Walliser_teller.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Raclettekaas op een Wallis-proeverij met vleeswaren."
+  },
+  "ch-berner-alpkase": {
+    "path": "assets/cheeses/ch-berner-alpkase.webp",
+    "title": "Hobelkaese 8364.jpg",
+    "author": "Mike Lehmann, Mike Switzerland 11:02, 19 November 2006 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hobelkaese_8364.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "de-handkase": {
+    "path": "assets/cheeses/de-handkase.webp",
+    "title": "Handkaese 20060117.jpg",
+    "author": "Manuel Heinrich Emha",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Handkaese_20060117.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "de-harzer": {
+    "path": "assets/cheeses/de-harzer.webp",
+    "title": "Harzer Käse.jpg",
+    "author": "MarkusHagenlocher",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Harzer_K%C3%A4se.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "de-quark": {
+    "path": "assets/cheeses/de-quark.webp",
+    "title": "Skimmed milk quark on spoon.jpg",
+    "author": "SKopp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Skimmed_milk_quark_on_spoon.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "de-butterkase": {
+    "path": "assets/cheeses/de-butterkase.webp",
+    "title": "DeutschButterkäse.jpg",
+    "author": "Porsche997SBS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:DeutschButterk%C3%A4se.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "de-cambozola": {
+    "path": "assets/cheeses/de-cambozola.webp",
+    "title": "Cambozola cheese.jpg",
+    "author": "Jorchr",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cambozola_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "de-limburger": {
+    "path": "assets/cheeses/de-limburger.webp",
+    "title": "Cheese limburger edit.jpg",
+    "author": "Original photo by John Sullivan. Edit own work.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheese_limburger_edit.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "be-brusselse-kaas": {
+    "path": "assets/cheeses/be-brusselse-kaas.webp",
+    "title": "Brusselse kaas.JPG",
+    "author": "Henxter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brusselse_kaas.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "be-chimay-kaas": {
+    "path": "assets/cheeses/be-chimay-kaas.webp",
+    "title": "Chimay grand cru.jpg",
+    "author": "Kubigula",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chimay_grand_cru.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: Chimay Grand Cru."
+  },
+  "be-orval-kaas": {
+    "path": "assets/cheeses/be-orval-kaas.webp",
+    "title": "Fromage d'Orval.jpg",
+    "author": "Fanny Schertzer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fromage_d%27Orval.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons",
+    "note": "Voorbeeld: Vieil Or van Orval."
+  },
+  "gr-graviera": {
+    "path": "assets/cheeses/gr-graviera.webp",
+    "title": "Graviera Kritis Kraounaki Rethymnou.jpg",
+    "author": "Catlemur",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Graviera_Kritis_Kraounaki_Rethymnou.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gr-kefalotyri": {
+    "path": "assets/cheeses/gr-kefalotyri.webp",
+    "title": "Kefalotyri.jpg",
+    "author": "J.P.Lon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kefalotyri.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gr-kasseri": {
+    "path": "assets/cheeses/gr-kasseri.webp",
+    "title": "Kasseri Leveti AB.jpg",
+    "author": "Catlemur",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasseri_Leveti_AB.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gr-manouri": {
+    "path": "assets/cheeses/gr-manouri.webp",
+    "title": "Manouri.jpg",
+    "author": "Antonio Fajardo i López",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manouri.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gr-mizithra": {
+    "path": "assets/cheeses/gr-mizithra.webp",
+    "title": "Homemade Mizithra.jpg",
+    "author": "grongar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Homemade_Mizithra.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gr-anthotyros": {
+    "path": "assets/cheeses/gr-anthotyros.webp",
+    "title": "Ανθότυρος.JPG",
+    "author": "Giorgos ab1234",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%BD%CE%B8%CF%8C%CF%84%CF%85%CF%81%CE%BF%CF%82.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gr-metsovone": {
+    "path": "assets/cheeses/gr-metsovone.webp",
+    "title": "Μετσοβόνε 6304.jpg",
+    "author": "C messier",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B5%CF%84%CF%83%CE%BF%CE%B2%CF%8C%CE%BD%CE%B5_6304.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "gr-kopanisti": {
+    "path": "assets/cheeses/gr-kopanisti.webp",
+    "title": "Κοπανιστή 2844.jpg",
+    "author": "C messier",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%80%CE%B1%CE%BD%CE%B9%CF%83%CF%84%CE%AE_2844.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "pt-queijo-serra-da-estrela": {
+    "path": "assets/cheeses/pt-queijo-serra-da-estrela.webp",
+    "title": "Queijo Serra da Estrela.jpg",
+    "author": "Adriao",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Queijo_Serra_da_Estrela.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "pt-queijo-de-azeitao": {
+    "path": "assets/cheeses/pt-queijo-de-azeitao.webp",
+    "title": "Queijo de Azeitão.jpg",
+    "author": "Adriao",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queijo_de_Azeit%C3%A3o.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "pt-sao-jorge": {
+    "path": "assets/cheeses/pt-sao-jorge.webp",
+    "title": "Queijo São Jorge inteiro.jpg",
+    "author": "Adriao",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Queijo_S%C3%A3o_Jorge_inteiro.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "pt-queijo-de-nisa": {
+    "path": "assets/cheeses/pt-queijo-de-nisa.webp",
+    "title": "Queijo de nisa.jpg",
+    "author": "Adriao",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queijo_de_nisa.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "pt-queijo-rabacal": {
+    "path": "assets/cheeses/pt-queijo-rabacal.webp",
+    "title": "Queijo Rabaçal fresco.jpg",
+    "author": "Elingunnur",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queijo_Raba%C3%A7al_fresco.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "pt-queijo-de-castelo-branco": {
+    "path": "assets/cheeses/pt-queijo-de-castelo-branco.webp",
+    "title": "Queijo de Castelo Branco.jpg",
+    "author": "Adriao",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Queijo_de_Castelo_Branco.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "no-jarlsberg": {
+    "path": "assets/cheeses/no-jarlsberg.webp",
+    "title": "Jarlsberg cheese.jpg",
+    "author": "Holly Cheng",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jarlsberg_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "no-gamalost": {
+    "path": "assets/cheeses/no-gamalost.webp",
+    "title": "Gamalost-NorwegianOldCheese.jpg",
+    "author": "Quick fix",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gamalost-NorwegianOldCheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "no-norvegia": {
+    "path": "assets/cheeses/no-norvegia.webp",
+    "title": "Norvegia.jpg",
+    "author": "Jarvin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Norvegia.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "no-pultost": {
+    "path": "assets/cheeses/no-pultost.webp",
+    "title": "Pultost.jpg",
+    "author": "Jan-Tore Egge",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pultost.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "dk-danablu": {
+    "path": "assets/cheeses/dk-danablu.webp",
+    "title": "Danish Blue cheese.jpg",
+    "author": "No machine-readable author provided. Brookie assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Danish_Blue_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "dk-danbo": {
+    "path": "assets/cheeses/dk-danbo.webp",
+    "title": "Danbo Cheese.jpg",
+    "author": "Niet opgegeven",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Danbo_Cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "dk-esrom": {
+    "path": "assets/cheeses/dk-esrom.webp",
+    "title": "Esrom.jpg",
+    "author": "pastorius",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Esrom.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "se-vasterbottensost": {
+    "path": "assets/cheeses/se-vasterbottensost.webp",
+    "title": "Vasterbottensost.jpg",
+    "author": "ErikHillbom",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vasterbottensost.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "se-prastost": {
+    "path": "assets/cheeses/se-prastost.webp",
+    "title": "Prastost.jpg",
+    "author": "Nordelch",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prastost.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "se-greve": {
+    "path": "assets/cheeses/se-greve.webp",
+    "title": "Wedge of Swedish Grevé cheese.jpg",
+    "author": "Ankara",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wedge_of_Swedish_Grev%C3%A9_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "se-herrgardsost": {
+    "path": "assets/cheeses/se-herrgardsost.webp",
+    "title": "Herrgardsost 2008.jpg",
+    "author": "--Holger.Ellgaard (talk) 16:26, 29 October 2008 (UTC)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Herrgardsost_2008.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fi-leipajuusto": {
+    "path": "assets/cheeses/fi-leipajuusto.webp",
+    "title": "Leipäjuusto cheese with cloudberry jam.jpg",
+    "author": "Teemu Rajala",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Leip%C3%A4juusto_cheese_with_cloudberry_jam.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "fi-oltermanni": {
+    "path": "assets/cheeses/fi-oltermanni.webp",
+    "title": "Juust Oltermanni.jpg",
+    "author": "Ville Säävuori",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Juust_Oltermanni.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "at-tiroler-graukase": {
+    "path": "assets/cheeses/at-tiroler-graukase.webp",
+    "title": "Tyrolean grey cheese Loaf Cut.jpg",
+    "author": "RudolfSimon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tyrolean_grey_cheese_Loaf_Cut.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "at-montafoner-sura-kees": {
+    "path": "assets/cheeses/at-montafoner-sura-kees.webp",
+    "title": "Sura-Kees.JPG",
+    "author": "Clemens M. Brandstetter, Buers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sura-Kees.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ie-gubbeen": {
+    "path": "assets/cheeses/ie-gubbeen.webp",
+    "title": "Cheese 61 bg 080106.jpg",
+    "author": "The original uploader was Y6y6y6 at English Wikipedia.. The author is Jon Sullivan.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheese_61_bg_080106.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "pl-oscypek": {
+    "path": "assets/cheeses/pl-oscypek.webp",
+    "title": "Oscypki.jpg",
+    "author": "Pawel Swiegoda (Paberu)",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Oscypki.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "pl-bryndza-podhalanska": {
+    "path": "assets/cheeses/pl-bryndza-podhalanska.webp",
+    "title": "Bryndza cheese.jpg",
+    "author": "Maciarka",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bryndza_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "pl-twarog": {
+    "path": "assets/cheeses/pl-twarog.webp",
+    "title": "Twarog, Poznan, 2018, Smaki Regionow.jpg",
+    "author": "MOs810",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Twarog,_Poznan,_2018,_Smaki_Regionow.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "cz-olomoucke-tvaruzky": {
+    "path": "assets/cheeses/cz-olomoucke-tvaruzky.webp",
+    "title": "Olomoucké tvarůžky (3).jpg",
+    "author": "Chmee2",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Olomouck%C3%A9_tvar%C5%AF%C5%BEky_(3).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "cz-hermelin": {
+    "path": "assets/cheeses/cz-hermelin.webp",
+    "title": "Hermelín.jpg",
+    "author": "Savencia Fromage & Dairy Czech Republic, a.s.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hermel%C3%ADn.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "sk-ostiepok": {
+    "path": "assets/cheeses/sk-ostiepok.webp",
+    "title": "Oštiepok.JPG",
+    "author": "Maciarka",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:O%C5%A1tiepok.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "hr-paski-sir": {
+    "path": "assets/cheeses/hr-paski-sir.webp",
+    "title": "Paški sir.JPG",
+    "author": "Silverije",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pa%C5%A1ki_sir.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ro-telemea": {
+    "path": "assets/cheeses/ro-telemea.webp",
+    "title": "Telemea.jpg",
+    "author": "Glavior",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Telemea.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "tr-beyaz-peynir": {
+    "path": "assets/cheeses/tr-beyaz-peynir.webp",
+    "title": "White cheese from Turkey.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:White_cheese_from_Turkey.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "tr-kasar": {
+    "path": "assets/cheeses/tr-kasar.webp",
+    "title": "Kaşar peyniri.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ka%C5%9Far_peyniri.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "tr-tulum": {
+    "path": "assets/cheeses/tr-tulum.webp",
+    "title": "Turkish cheese. Istanbul, Turkey, Southeastern Europe.jpg",
+    "author": "Mstyslav Chernov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkish_cheese._Istanbul,_Turkey,_Southeastern_Europe.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ge-sulguni": {
+    "path": "assets/cheeses/ge-sulguni.webp",
+    "title": "Sulguni slice.JPG",
+    "author": "Jonathan Cardy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sulguni_slice.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "in-paneer": {
+    "path": "assets/cheeses/in-paneer.webp",
+    "title": "Panir Paneer Indian cheese fresh.jpg",
+    "author": "Sonja Pauen - Stanhopea",
+    "license": "CC BY 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Panir_Paneer_Indian_cheese_fresh.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "mx-queso-oaxaca": {
+    "path": "assets/cheeses/mx-queso-oaxaca.webp",
+    "title": "Quesillo de Oaxaca.png",
+    "author": "nsaum75¡שיחת!‎",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quesillo_de_Oaxaca.png",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "mx-cotija": {
+    "path": "assets/cheeses/mx-cotija.webp",
+    "title": "Cotija (5200441615).jpg",
+    "author": "Leslie Seaton from Seattle, WA, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cotija_(5200441615).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "mx-queso-chihuahua": {
+    "path": "assets/cheeses/mx-queso-chihuahua.webp",
+    "title": "Queso Chihuahua con forma del estado.png",
+    "author": "Levi bernardo",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_Chihuahua_con_forma_del_estado.png",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "us-monterey-jack": {
+    "path": "assets/cheeses/us-monterey-jack.webp",
+    "title": "Vella Cheese Young Jack (cropped).jpg",
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vella_Cheese_Young_Jack_(cropped).jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "us-pepper-jack": {
+    "path": "assets/cheeses/us-pepper-jack.webp",
+    "title": "Pepperjack Cheese.jpg",
+    "author": "Daniel Olsen (talk)",
+    "license": "CC BY 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pepperjack_Cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "us-colby": {
+    "path": "assets/cheeses/us-colby.webp",
+    "title": "Colby Cheese.jpg",
+    "author": "Jeff the quiet",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colby_Cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "us-cream-cheese": {
+    "path": "assets/cheeses/us-cream-cheese.webp",
+    "title": "Philly cream cheese.jpg",
+    "author": "Renee Comet (photographer)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Philly_cream_cheese.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "us-humboldt-fog": {
+    "path": "assets/cheeses/us-humboldt-fog.webp",
+    "title": "Cheese 30 bg 051906.jpg",
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheese_30_bg_051906.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "br-queijo-minas": {
+    "path": "assets/cheeses/br-queijo-minas.webp",
+    "title": "Queijo Minas Frescal.JPG",
+    "author": "The original uploader was Hellkt at German Wikipedia.\n\n(Original text: de:Benutzer:Hellkt)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Queijo_Minas_Frescal.JPG",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "br-queijo-coalho": {
+    "path": "assets/cheeses/br-queijo-coalho.webp",
+    "title": "Queijo coalho.jpg",
+    "author": "Thiago Parente Lima",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queijo_coalho.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
+  },
+  "ar-reggianito": {
+    "path": "assets/cheeses/ar-reggianito.webp",
+    "title": "Reggianito.jpg",
+    "author": "Veltrain (talk)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Reggianito.jpg",
+    "modified": "Verkleind en geconverteerd naar WebP",
+    "sourceType": "Wikimedia Commons"
   }
 };

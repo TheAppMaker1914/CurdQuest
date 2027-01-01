@@ -1,15 +1,15 @@
-# CurdQuest — v0.3.0
+# CurdQuest — v0.4.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
 ## Updaten op GitHub Pages
 1. Maak voor de zekerheid via Profiel → Back-up downloaden een back-up van je proefgegevens.
 2. Pak de ZIP uit.
-3. Upload de **inhoud** van de uitgepakte map naar de hoofdmap van de bestaande repository. Overschrijf de bestanden met dezelfde naam. De nieuwe kaartbestanden zijn `data/world-map.js`, `js/world-map.js` en `MAP-CREDITS.md`. Upload ook de gewijzigde bestaande bestanden.
+3. Upload de **inhoud** van de uitgepakte map naar de hoofdmap van de bestaande repository. Overschrijf de bestanden met dezelfde naam. Upload ook alle nieuwe bestanden in `assets/cheeses/`, `data/photos.js` en beide fotodocumenten.
 4. Commit de updates op de main-branch. GitHub Pages publiceert dezelfde website opnieuw.
 5. Vernieuw de pagina (Ctrl+F5 op Windows).
 
-De oorspronkelijke 30 kaas-ID's en de lokale opslagsleutel zijn ongewijzigd. Bestaande gebruikersgegevens blijven behouden zolang dezelfde website-oorsprong en browseropslag gebruikt worden.
+Alle 327 kaas-ID's en de lokale opslagsleutel zijn ongewijzigd. Bestaande gebruikersgegevens blijven behouden zolang dezelfde website-oorsprong en browseropslag gebruikt worden.
 
 ## Testen
 Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python3 -m http.server 8000` en bezoek http://localhost:8000.
@@ -29,7 +29,11 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - MAP-CREDITS.md: bron en licentie van de kaart
 - tests/smoke-test.js: geautomatiseerde gegevens- en schermlogicatest (uitvoeren met `node tests/smoke-test.js`)
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
+- PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.4.0
+212 van de 327 catalogusrecords hebben een lokale foto (183 nieuw). Maker, licentie en bron staan bij elke foto. Productverpakkingen en voorbeeldproducten zijn apart gelabeld. Voor 115 records is nog geen passende foto gevonden. Er zijn geen externe afbeeldings-API’s, abonnementen, online accounts of database toegevoegd. De catalogus en lokale opslag zijn ongewijzigd.
 
 ## Versie 0.3.0
 Interactieve wereldkaart in het kaaspaspoort, met landkleuren voor de voortgang, wereld- en Europazoom, in- en uitzoomen, verslepen, landkeuze via de kaart of een lijst en directe filters naar alle kazen / nog niet geproefde kazen per land. De kaartgegevens zijn lokaal beschikbaar; er is geen kaart-API of account vereist. De knop 'Proefmoment toevoegen' heet nu '★ Kaas beoordelen'.
