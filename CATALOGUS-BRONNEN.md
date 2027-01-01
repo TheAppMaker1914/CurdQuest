@@ -18,3 +18,6 @@ BOB = beschermde oorsprongsbenaming (PDO, AOP, DOP); BGA = beschermde geografisc
 Rijping is waar mogelijk weergegeven, maar algemene typen kunnen door verschillende makers anders worden geproduceerd. Het land duidt de herkomst van de stijl of product aan, niet noodzakelijk het productieland van ieder exemplaar. Combinatiesuggesties zijn algemene smaakideeën per type en geen officiële aanbevelingen van de producent.
 
 De afbeeldingen staan los van de databaserecords. Voor foto's: zie PHOTO-CREDITS.md en de bronvermeldingen in de app.
+
+## Encyclopedie v0.11.0
+De nieuwe aanvullende bronfiches staan los van de oorspronkelijke catalogus. Zie ENCYCLOPEDIE-BRONNEN.md voor hun specifieke bronnen, beperkingen en getoonde aanvullingen.

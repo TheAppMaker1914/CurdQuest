@@ -1,8 +1,9 @@
-# Fotostatus CurdQuest v0.9.0
+# Fotostatus CurdQuest v0.11.0
 
 - 327 catalogusrecords; 248 met foto (76%); 79 zonder foto.
 - Nederland: 32/100 met foto. Internationaal: 216/227 met foto.
-- 1 nieuwe foto ten opzichte van v0.8.0.
+- Geen nieuwe foto ten opzichte van v0.10.0.
+- Nieuwe zoekronde: onder meer Roomano, Boeren-Leidse, Stolwijkse, Canestrato Pugliese, Casatella Trevigiana, Spressa delle Giudicarie, Crowdie, Caboc, Maredsous, Samsø, Vorarlberger Bergkäse en Slovenská bryndza. De geraadpleegde resultaten leverden geen bruikbare, correct geïdentificeerde vrij gelicentieerde kaasfoto op.
 - 58 ontbrekende foto’s zijn specifieke Hooidammer- of Henri Willig-varianten.
 
 Voor de nieuwe zoekronde zijn Wikimedia Commons geraadpleegd. Niet alle bronnen konden worden bereikt; specifieke productnamen of hergebruikrechten waren vaak niet bevestigd. Geen alternatieve kaas als exacte merk- of rijpingsvariant gebruikt. Een voorbeeld van een brede kaassoort kan een verpakking of herkenbare smaakvariant tonen; dit is gemarkeerd als voorbeeldproduct en in de toelichting gespecificeerd.

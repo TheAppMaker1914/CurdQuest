@@ -1,4 +1,4 @@
-# CurdQuest — v0.10.0
+# CurdQuest — v0.11.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
@@ -35,11 +35,21 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - data/region-maps.js: 625 vereenvoudigde bestuurlijke kaartgebieden in 29 landen
 - js/region-map.js: selectie, regionale voortgang en koppeling naar de catalogus
 - tools/build-region-maps.py: optioneel reproduceerbaar kaartgenerator-script
+- data/encyclopedia.js: 27 aanvullende kaasfiches en 41 bronverwijzingen
+- js/encyclopedia.js en js/encyclopedia-ui.js: type-uitleg, zoekfilters, vergelijkbare kazen en encyclopedieweergave
+- ENCYCLOPEDIE-BRONNEN.md: scope, bronnen en kwaliteit van de nieuwe fiches
 - MAP-CREDITS.md: bron en licentie van de kaarten
 - tests/smoke-test.js: geautomatiseerde gegevens- en schermlogicatest (uitvoeren met `node tests/smoke-test.js`)
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.11.0
+Nieuwe Kaasencyclopedie op Home en Ontdekken. Alle 327 cataloguskazen hebben een fiche; er zijn zoekfilters voor land, kaastype en diepgang, uitleg per kaastype en een woordenlijst. De detailpagina bevat een nieuw gedeelte met kaasinformatie, bronverwijzingen en vergelijkbare kazen. De knop Kaas beoordelen en de verlanglijstknop staan nu vóór de uitgebreide encyclopedische informatie, zodat ze snel bereikbaar blijven.
+
+27 fiches bevatten nieuwe, specifieke informatie op basis van 41 bronverwijzingen (officiële productdossiers, producentenorganisaties en type-naslag). De overige 300 fiches tonen bestaande catalogusgegevens en duidelijk gemarkeerde algemene type-uitleg. Niet geverifieerde korst- of rijpingsgegevens worden niet als productfeit gepresenteerd. Bij de uitgebreide fiches worden gecorrigeerde of aangevulde herkomstbenamingen en rijpingstijden in de weergave gebruikt, zonder de oorspronkelijke catalogusgegevens te overschrijven. Vergelijkbare kazen zijn een lokale selectie op basis van kaasfamilie, type en melksoort, geen voorspelling van smaak. 27 fiches hebben specifieke redactionele combinatie-ideeën. Deze zijn suggesties, geen officiële producentenadviezen.
+
+Alle 327 IDs, 248 foto's, regiokaarten en de lokale opslagsleutel blijven behouden. De fotozoekronde heeft geen nieuwe foto opgeleverd waarvan de soort en vrije hergebruikrechten beide konden worden bevestigd. Geen nieuwe opslagvelden, online accounts, kaartdiensten of abonnementen. Raadpleeg ENCYCLOPEDIE-BRONNEN.md.
 
 ## Versie 0.10.0
 De wereldkaart in het kaaspaspoort opent nu bij landselectie een interactieve regiokaart. Alle 29 cataloguslanden hebben een lokale kaart met bestuurlijke gebieden (625 in totaal), waaronder 13 regio’s van Europees Frankrijk, 20 Italiaanse regio’s en 12 Nederlandse provincies. De kleuren vertegenwoordigen je proefvoortgang, net als op de wereldkaart. Tik op een gebied of gebruik de keuzelijst om de voortgang van het gebied en de gekoppelde kaasstreken te zien. Bekijk alle passende kazen of uitsluitend nog niet geproefde kazen in Ontdekken. Wis het kaartgebied om weer alle kazen van het geselecteerde land te zien.
