@@ -521,3 +521,22 @@
 .custom-match small{display:block;color:var(--muted);font-size:12px}
 .custom-match .btn{flex:none}
 .blind-sample .large-art{max-height:210px;margin:12px 0}
+
+/* Barcodes: lokaal zoeken, camera en koppelingen. */
+.scan-teaser{display:flex;align-items:center;gap:12px;margin:12px 0}
+.scan-teaser p{font-size:13px;margin:4px 0}
+.scan-teaser .btn{flex:none}
+.scan-camera{display:flex;align-items:center;flex-wrap:wrap;gap:9px;background:#edf3e6;padding:12px;border-radius:12px;margin:12px 0}
+.scan-camera video{display:block;width:100%;max-height:250px;object-fit:contain;background:#183c2b;border-radius:10px}
+.scan-camera video[hidden]{display:none}
+.scan-camera p{width:100%;font-size:13px;margin:3px 0}
+.barcode-detail{margin:14px 0;padding:13px}
+.barcode-detail h3{margin:0}
+.barcode-detail p{font-size:13px;margin:8px 0}
+.barcode-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:8px 0}
+.barcode-row strong{flex:1;min-width:120px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.barcode-detail>.btn{margin-top:8px}
+#barcode-matches{max-height:350px;overflow:auto;margin:8px 0 12px}
+#barcode-matches+.btn{margin:8px 0}
+.rp-cheese>.btn{margin:8px 0}
+@media(max-width:385px){.scan-teaser{flex-wrap:wrap}.scan-teaser .btn{width:100%}}

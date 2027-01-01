@@ -3,7 +3,7 @@ let reviewPhotoDraft=[],reviewPhotoId="",reviewPhotoBusy=false,reviewPhotoMessag
 function beginReviewPhotos(r){reviewPhotoToken++;reviewPhotoId=r?.id||"";reviewPhotoDraft=ReviewPhotos.list(r).slice();reviewPhotoBusy=false;reviewPhotoMessage=""}
 function cancelReviewPhotos(){reviewPhotoToken++;reviewPhotoDraft=[];reviewPhotoId="";reviewPhotoBusy=false;reviewPhotoMessage=""}
 function photoDraftMarkup(){
- const count=reviewPhotoDraft.length,remaining=ReviewPhotos.remaining(state().reviews,reviewPhotoId,reviewPhotoDraft);
+ const count=reviewPhotoDraft.length,remaining=ReviewPhotos.remaining(allPhotoRecords(),reviewPhotoId,reviewPhotoDraft);
  return '<div class="rp-head"><strong>'+count+'/'+ReviewPhotos.MAX_COUNT+' foto’s</strong><span>'+Math.round(remaining/ReviewPhotos.BUDGET*100)+'% fotoruimte vrij</span></div>'+
  (count?'<div class="rp-grid">'+reviewPhotoDraft.map((p,i)=>'<div class="rp-preview"><img src="'+esc(p)+'" alt="Persoonlijke foto '+(i+1)+'"><button type="button" class="rp-remove" data-review-photo-remove="'+i+'" aria-label="Foto '+(i+1)+' verwijderen" '+(reviewPhotoBusy?"disabled":"")+'>×</button></div>').join("")+'</div>':'')+
  '<label class="rp-picker'+(reviewPhotoBusy||count>=ReviewPhotos.MAX_COUNT||remaining<4000?" rp-disabled":"")+'" for="review-photo-files"><span aria-hidden="true">＋</span> '+(reviewPhotoBusy?"Foto verwerken…":"Foto kiezen")+'<input id="review-photo-files" type="file" accept="image/*" multiple '+(reviewPhotoBusy||count>=ReviewPhotos.MAX_COUNT||remaining<4000?"disabled":"")+'></label>'+
@@ -24,7 +24,7 @@ async function addReviewPhotos(files){
    try{
     const p=await ReviewPhotos.compress(file);
     if(token!==reviewPhotoToken)return;
-    if(p.length>ReviewPhotos.remaining(state().reviews,reviewPhotoId,reviewPhotoDraft)){message="De lokale fotoruimte is bijna vol. Verwijder eerst een oude foto.";break}
+    if(p.length>ReviewPhotos.remaining(allPhotoRecords(),reviewPhotoId,reviewPhotoDraft)){message="De lokale fotoruimte is bijna vol. Verwijder eerst een oude foto.";break}
     reviewPhotoDraft.push(p);
    }catch(error){if(token!==reviewPhotoToken)return;message=error.message||"Foto kon niet worden verwerkt."}
   }
@@ -42,6 +42,6 @@ function cheesePersonalPhotos(c){
  return reviews.length?'<details class="rp-cheese"><summary>Mijn foto’s ('+ReviewPhotos.count(reviews)+')</summary>'+reviews.map(r=>'<div class="rp-cheese-review"><span class="muted">'+esc(r.date)+'</span>'+personalReviewPhotos(r)+'</div>').join("")+'</details>':'';
 }
 function photoStorageInfo(){
- const count=ReviewPhotos.count(state().reviews),usage=ReviewPhotos.used(state().reviews),percentage=Math.round(100*usage/ReviewPhotos.BUDGET);
- return '<div class="rp-storage"><div class="row-between"><strong>Persoonlijke foto-opslag</strong><span>'+count+' foto’s · '+percentage+'%</span></div><div class="progress" role="progressbar" aria-label="Gebruikte fotoruimte" aria-valuenow="'+percentage+'" aria-valuemin="0" aria-valuemax="100"><div style="width:'+percentage+'%"></div></div><p class="muted">Lokale limiet: 1,8 miljoen tekens voor verkleinde foto’s. Een back-up bevat ook je foto’s. Verwijder foto’s via Bewerken als je ruimte nodig hebt.</p></div>';
+ const count=ReviewPhotos.count(allPhotoRecords()),usage=ReviewPhotos.used(allPhotoRecords()),percentage=Math.round(100*usage/ReviewPhotos.BUDGET);
+ return '<div class="rp-storage"><div class="row-between"><strong>Persoonlijke foto-opslag</strong><span>'+count+' foto’s · '+percentage+'%</span></div><div class="progress" role="progressbar" aria-label="Gebruikte fotoruimte" aria-valuenow="'+percentage+'" aria-valuemin="0" aria-valuemax="100"><div style="width:'+percentage+'%"></div></div><p class="muted">Lokale limiet: 1,8 miljoen tekens voor verkleinde kaas- en proefmomentfoto’s samen. Een back-up bevat ook je foto’s. Verwijder foto’s via Bewerken of Foto’s beheren als je ruimte nodig hebt.</p></div>';
 }

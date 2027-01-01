@@ -1,4 +1,4 @@
-# CurdQuest — v0.14.0
+# CurdQuest — v0.15.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
@@ -45,6 +45,15 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.15.0 — barcodescanner en eigen kaasfoto’s
+- Vanuit Proeven: camera openen, barcode (EAN-8, EAN-13, UPC-A) lezen, nummer bevestigen of handmatig invoeren. De camera vereist toestemming en een veilige HTTPS-omgeving (op localhost werkt dit eveneens); bij ontbreken van camera of onleesbare code is handmatige invoer beschikbaar. Camera stopt bij verlaten, sluiten, achtergrond of herkenning. Beelden worden niet opgeslagen of verstuurd.
+- Native BarcodeDetector indien beschikbaar, anders een eenvoudige lokale streepjesdecoder voor recht gehouden barcodes met voldoende contrast. De decoder is getest op synthetische afbeeldingen; fysieke camerascans en apparaatcompatibiliteit moeten nog getest worden. UPC-E, QR en andere formaten vallen buiten deze versie. Zie https://developer.mozilla.org/en-US/docs/Web/API/BarcodeDetector.
+- Geldige controlecijfers, leidende nullen en dubbele UPC-A/EAN-13-equivalenten worden gecontroleerd. Tot 2000 lokale barcodekoppelingen, meerdere per kaas, één kaas per barcode. Onbekend: bestaande kaas zoeken of privékaas met vooraf ingevulde barcode maken. Bij een kaas kunnen koppelingen worden toegevoegd, verplaatst na bevestiging of verwijderd. De gewone zoekfunctie ondersteunt eveneens gekoppelde barcodes.
+- Geen vooraf ingevulde commerciële productbarcodes, geen externe API en geen automatische productidentificatie buiten eigen koppelingen. Openbare barcodevoorstellen en moderatie worden pas bij de online database gebouwd.
+- Bij eigen kaas alleen naam en land verplicht, onbekende melksoort/kaastype opgeslagen als Niet bekend. Optionele barcode, producent, rijping, regio, bron en maximaal drie kaasfoto’s. Eerste foto is hoofdfoto, overige zichtbaar in de privégalerij; foto’s achteraf beheren en verwijderen.
+- Foto’s worden lokaal naar JPEG verkleind zonder originele metadata. Eén gedeeld fotobudget van 1,8 miljoen tekens voor persoonlijke kaasfoto’s en proefmomentfoto’s samen. Export bevat de foto’s en barcodekoppelingen; oude back-ups blijven geldig. Opslag is transactioneel. Publieke foto-inzendingen en rechtenbevestiging volgen pas bij de online database.
+- De 327 cataloguskazen, 248 openbare foto's, 102 bronfiches en opslagsleutel blijven behouden. Geen online diensten of extra opslagkosten.
 
 ## Versie 0.14.0 — Kaasplankje en privékaas
 - Kaasplankje vervangt Blindproeverij in de navigatie en nieuwe proefdagboeknotities. Kies gewoon (namen en eventuele catalogusfoto zichtbaar) of blind (namen verborgen tot de onthulling). Oude sessies zonder modus blijven blind; bestaande scores en koppelingen blijven ongewijzigd.
