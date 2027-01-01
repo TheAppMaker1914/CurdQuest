@@ -1,4 +1,4 @@
-# CurdQuest — v0.13.0
+# CurdQuest — v0.13.1
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
@@ -37,7 +37,7 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - data/region-maps.js: 625 vereenvoudigde bestuurlijke kaartgebieden in 29 landen
 - js/region-map.js: selectie, regionale voortgang en koppeling naar de catalogus
 - tools/build-region-maps.py: optioneel reproduceerbaar kaartgenerator-script
-- data/encyclopedia.js: 27 aanvullende kaasfiches en 41 bronverwijzingen
+- data/encyclopedia.js: 102 aanvullende kaasfiches en 116 bronverwijzingen
 - js/encyclopedia.js en js/encyclopedia-ui.js: type-uitleg, zoekfilters, vergelijkbare kazen en encyclopedieweergave
 - ENCYCLOPEDIE-BRONNEN.md: scope, bronnen en kwaliteit van de nieuwe fiches
 - MAP-CREDITS.md: bron en licentie van de kaarten
@@ -45,6 +45,13 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - PHOTO-STATUS.md: lijst met beschikbare en nog ontbrekende foto’s
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.13.1 — individuele kaasfiches
+- Alle 327 kaasfiches tonen alleen gegevens over de betreffende kaas; uitleg per type, keurmerken en algemene korstinformatie staan in het encyclopedieoverzicht.
+- 102 specifiek nagezochte bronfiches (75 nieuwe); de overige 225 zijn beknopte fiches met bestaande catalogusgegevens. Onbekende aanvullende details blijven weg.
+- Bij ontbrekende rijpingsgegevens staat nu "Niet bekend". Bekende, specifiek nagezochte rijping krijgt voorrang.
+- Algemene combinatiesuggesties per kaastype zijn uit de individuele detailweergave verwijderd; specifieke combinatiesuggesties blijven.
+- Kaas-ID’s, opslag, foto’s en overige functies zijn ongewijzigd. Geen online diensten toegevoegd.
 
 ## Versie 0.13.0
 Blindproeverijen zijn bereikbaar via Home en Proeven. Eén organisator selecteert 2–12 verschillende kazen uit de catalogus (inclusief eigen kazen) en kiest vaste of willekeurige volgorde. De app toont een geheime voorbereidingslijst met lettercodes A–L. De organisator legt de bijbehorende kazen klaar en start de proeverij. Daarna toont de app alleen de lettercode van het volgende monster en de voortgang, geen kaasnaam, foto of herkomst. De proever geeft per kaas een score tussen 0,5 en 5 sterren, optionele proefnotities en een optionele gok. Elke opgeslagen score blijft bewaard en de sessie kan worden hervat. Na de laatste score kiest de proever zelf wanneer de namen worden onthuld; de ranglijst toont de hoogste score eerst, met gedeelde favorieten bij gelijke scores.

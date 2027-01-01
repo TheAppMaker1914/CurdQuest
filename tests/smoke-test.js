@@ -282,13 +282,13 @@ assert(!panel.innerHTML.includes("Regiokaart · Nederland"));
 console.log("PASS: 29 regiokaarten, 625 gebieden, voortgang, Franse streekselecties, kaart- en keuzelijstinteractie, toetsenbord, filterreset en regionale proefstatus.");
 
 // Encyclopedie: 327 basisfiches, bronverifieerbare uitbreidingen, filters en koppelingen.
-assert.equal(run("Object.keys(ENCYCLOPEDIA_DATA).length"),27);
-assert.equal(run("Object.keys(ENCYCLOPEDIA_SOURCES).length"),41);
-assert(run("Object.entries(ENCYCLOPEDIA_DATA).every(([id,x])=>CHEESES.some(c=>c.id===id)&&x.production&&x.aging&&x.texture&&x.rind&&x.sources.length&&x.sources.every(k=>Object.hasOwn(ENCYCLOPEDIA_SOURCES,k)))"));
+assert.equal(run("Object.keys(ENCYCLOPEDIA_DATA).length"),102);
+assert.equal(run("Object.keys(ENCYCLOPEDIA_SOURCES).length"),116);
+assert(run("Object.entries(ENCYCLOPEDIA_DATA).every(([id,x])=>CHEESES.some(c=>c.id===id)&&(x.production||x.aging||x.texture||x.rind||x.history)&&x.sources.length&&x.sources.every(k=>Object.hasOwn(ENCYCLOPEDIA_SOURCES,k)))"));
 assert(run("Object.values(ENCYCLOPEDIA_SOURCES).every(s=>s.label&&s.url.startsWith('https://'))"));
 assert.equal(run("Encyclopedia.find(CHEESES).length"),327);
-assert.equal(run("Encyclopedia.find(CHEESES,{depth:'extended'}).length"),27);
-assert.equal(run("Encyclopedia.find(CHEESES,{depth:'basic'}).length"),300);
+assert.equal(run("Encyclopedia.find(CHEESES,{depth:'extended'}).length"),102);
+assert.equal(run("Encyclopedia.find(CHEESES,{depth:'basic'}).length"),225);
 assert(run("Encyclopedia.find(CHEESES,{country:'Frankrijk',depth:'extended'}).every(c=>c.country==='Frankrijk'&&Encyclopedia.get(c.id))"));
 assert.equal(run("Encyclopedia.find(CHEESES,{q:'parmigiano'}).find(c=>c.id==='it-parm').id"),"it-parm");
 assert.equal(run("Encyclopedia.get('custom-test')"),null);
@@ -303,9 +303,9 @@ assert.equal(run("page"),"encyclopedia");
 assert(run("encyclopediaPage().includes('Leer de kaasfamilies kennen')&&encyclopediaPage().includes('Keurmerken en kaasbegrippen')"));
 assert.equal(nodes.get("#enc-count").textContent,"327 kazen");
 handlers.change[0]({target:{id:"enc-depth",value:"extended"}});
-assert.equal(nodes.get("#enc-count").textContent,"27 kazen");
+assert.equal(nodes.get("#enc-count").textContent,"102 kazen");
 handlers.input[0]({target:{id:"enc-query",value:"Roquefort"}});
-assert.equal(nodes.get("#enc-count").textContent,"2 kazen"); // Ook Blue Stilton: Penicillium roqueforti.
+assert(run("Encyclopedia.find(CHEESES,{q:'Roquefort',depth:'extended'}).some(c=>c.id==='fr-roq')"));
 assert(nodes.get("#enc-results").innerHTML.includes("Roquefort"));
 clickApp({action:"enc-reset"});assert.equal(nodes.get("#enc-count").textContent,"327 kazen");
 clickApp({action:"enc-more"});assert.equal(run("encyclopediaShown"),48);
@@ -315,9 +315,14 @@ assert(nodes.get("#modal-content").innerHTML.includes("Minimaal 90 dagen")&&node
 clickApp({encCheese:"it-parm"});
 assert(nodes.get("#modal-content").innerHTML.includes("Minimaal 12 maanden")&&nodes.get("#modal-content").innerHTML.includes("caseïnemarkering"));
 run("details('custom-test')");
-assert(nodes.get("#modal-content").innerHTML.includes("Eigen kaas")&&nodes.get("#modal-content").innerHTML.includes("algemene type-uitleg")&&!nodes.get("#modal-content").innerHTML.includes("Uitgebreide bronfiche"));
+assert(nodes.get("#modal-content").innerHTML.includes("Eigen kaas")&&!nodes.get("#modal-content").innerHTML.includes("algemene type-uitleg")&&!nodes.get("#modal-content").innerHTML.includes("Bronnen voor deze fiche"));
 assert(run("validBackup(JSON.parse(JSON.stringify(state())))"));
-console.log("PASS: 327 encyclopediefiches, 27 gecontroleerde uitbreidingen, geldige bronnen, type-uitleg, zoek- en diepgangfilters, paginering, keurmerken, vergelijkbare kazen en bestaande beoordelingen.");
+run("details('de-all')");
+assert(nodes.get("#modal-content").innerHTML.includes("4 maanden")&&nodes.get("#modal-content").innerHTML.includes("Allgäu"));
+run("details('nl-leiden')");
+assert(nodes.get("#modal-content").innerHTML.includes("Niet bekend")&&nodes.get("#modal-content").innerHTML.includes("komijn")&&!nodes.get("#modal-content").innerHTML.includes("algemene type-uitleg")&&!nodes.get("#modal-content").innerHTML.includes("Algemene combinatiesuggesties"));
+assert(run("CHEESES.every(c=>!encyclopediaDetail(c,true).includes('algemene type-uitleg'))"));
+console.log("PASS: 327 encyclopediefiches, 102 brongerichte uitbreidingen, geldige bronnen, type-uitleg, zoek- en diepgangfilters, paginering, keurmerken, vergelijkbare kazen en bestaande beoordelingen.");
 
 // Persoonlijke foto's: optionele velden, veilig formaat, limieten, concept,
  // behoud van oude gegevens en atomair opslaan bij volle browseropslag.
