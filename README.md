@@ -1,11 +1,11 @@
-# CurdQuest — v0.2.0
+# CurdQuest — v0.3.0
 
 Een zelfstandige Nederlandstalige webapp zonder externe afhankelijkheden of buildstap.
 
 ## Updaten op GitHub Pages
 1. Maak voor de zekerheid via Profiel → Back-up downloaden een back-up van je proefgegevens.
 2. Pak de ZIP uit.
-3. Upload de **inhoud** van de uitgepakte map naar de hoofdmap van de bestaande repository. Overschrijf de bestanden met dezelfde naam. De map `assets/cheeses/` en het bestand `data/photos.js` zijn nieuw.
+3. Upload de **inhoud** van de uitgepakte map naar de hoofdmap van de bestaande repository. Overschrijf de bestanden met dezelfde naam. De nieuwe kaartbestanden zijn `data/world-map.js`, `js/world-map.js` en `MAP-CREDITS.md`. Upload ook de gewijzigde bestaande bestanden.
 4. Commit de updates op de main-branch. GitHub Pages publiceert dezelfde website opnieuw.
 5. Vernieuw de pagina (Ctrl+F5 op Windows).
 
@@ -24,8 +24,17 @@ Open index.html in een browser of serveer de projectmap met bijvoorbeeld `python
 - data/photos.js: fotobestanden en licenties
 - js/storage.js: lokale opslag
 - js/app.js: schermen, beoordelingen, paspoort, verlanglijst, back-up
+- data/world-map.js: vereenvoudigde offline wereldkaart
+- js/world-map.js: interactie, zoom, voortgang en landselectie
+- MAP-CREDITS.md: bron en licentie van de kaart
+- tests/smoke-test.js: geautomatiseerde gegevens- en schermlogicatest (uitvoeren met `node tests/smoke-test.js`)
 - PHOTO-CREDITS.md: volledige afbeeldingsattributies
 - CATALOGUS-BRONNEN.md: herkomst en kwaliteitsstatus van de catalogus
+
+## Versie 0.3.0
+Interactieve wereldkaart in het kaaspaspoort, met landkleuren voor de voortgang, wereld- en Europazoom, in- en uitzoomen, verslepen, landkeuze via de kaart of een lijst en directe filters naar alle kazen / nog niet geproefde kazen per land. De kaartgegevens zijn lokaal beschikbaar; er is geen kaart-API of account vereist. De knop 'Proefmoment toevoegen' heet nu '★ Kaas beoordelen'.
+
+De kaart toont de status van de huidige catalogus: grijs (geen kaas in de catalogus), geel (nog niets geproefd), lichtgroen (een of meer geproefd), donkergroen (alle kazen in de catalogus geproefd).
 
 ## Versie 0.2.0
 Nieuwe kaaskaarten en detailpagina's, zoekfilters (land, melk, soort, catalogustype, proefstatus, foto's), sorteren, paginering, lokale foto's met bronvermelding, rijping/keurmerk/geschiedenis waar vastgelegd en algemene suggesties voor combinaties.

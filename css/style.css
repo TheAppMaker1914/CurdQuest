@@ -45,3 +45,57 @@
 .pairing-row{display:flex;gap:8px;margin:7px 0;font-size:14px}
 .detail-source{font-size:13px;margin-top:12px}
 @media(max-width:650px){.cheese-card{padding:0}.card-info{padding:10px;gap:6px}.card-info h3{font-size:15px}.card-region{font-size:11px}.chip{font-size:10px;padding:3px 6px}.card-status{font-size:11px}.filters select{font-size:12px}.no-photo .cheese{font-size:32px}.detail-facts{gap:6px}}
+
+/* Interactieve kaaspaspoortkaart — v0.3 */
+.quest-map{padding:18px;margin:18px 0 8px;overflow:hidden}
+.qm-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.qm-heading h2{margin-bottom:4px}
+.qm-heading p{font-size:13px;margin:0}
+.qm-total{color:var(--muted);font-size:12px;white-space:nowrap;align-self:center}
+.qm-total strong{font-size:23px;color:var(--green)}
+.qm-toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:15px 0 9px}
+.qm-presets,.qm-zoom{display:flex;gap:5px}
+.qm-tool{border:1px solid var(--line);border-radius:8px;min-height:36px;padding:7px 12px;color:var(--green);font-size:13px;font-weight:700;background:var(--paper)}
+.qm-tool.active{background:var(--green);border-color:var(--green);color:white}
+.qm-zoom .qm-tool{font-size:20px;line-height:1;width:36px;padding:4px}
+.qm-frame{background:#e2eeeb;border:1px solid #d5e0dc;border-radius:13px;overflow:hidden;position:relative}
+.qm-frame svg{width:100%;height:auto;aspect-ratio:2.1/1;display:block;touch-action:none;user-select:none;cursor:grab}
+.qm-frame svg:active{cursor:grabbing}
+.qm-country,.qm-dot{stroke:#faf8ee;stroke-width:.7;vector-effect:non-scaling-stroke;fill-rule:evenodd}
+.qm-country.empty,.qm-legend i.empty{fill:#c5cfc4;background:#c5cfc4}
+.qm-country.available,.qm-dot.available,.qm-legend i.available{fill:#e9b64b;background:#e9b64b}
+.qm-country.started,.qm-dot.started,.qm-legend i.started{fill:#7ca66a;background:#7ca66a}
+.qm-country.complete,.qm-dot.complete,.qm-legend i.complete{fill:#14633a;background:#14633a}
+.qm-country[role=button],.qm-dot{cursor:pointer}
+.qm-country[role=button]:hover,.qm-dot:hover{stroke:#263f2e;stroke-width:1.6}
+.qm-country.selected,.qm-dot.selected,.qm-country:focus-visible{stroke:#073d20;stroke-width:2.2;outline:none}
+.qm-dot{stroke:#073d20;stroke-width:1.15}
+.qm-legend{display:flex;align-items:center;gap:9px 16px;flex-wrap:wrap;font-size:11px;color:#516657;margin:12px 0 14px}
+.qm-legend span{display:inline-flex;gap:5px;align-items:center}
+.qm-legend i{width:12px;height:12px;display:inline-block;border-radius:3px;border:1px solid #0000000c}
+.qm-select{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.qm-select label{margin:0;font-size:13px;white-space:nowrap}
+.qm-select select{background:#fff;font-size:14px;padding:10px;flex:1;min-width:0}
+.qm-detail{padding:14px;border:1px solid #dce5d8;border-radius:13px;background:#f1f5ed;min-height:83px}
+.qm-empty{display:flex;align-items:center;gap:12px}
+.qm-empty>span{font-size:30px}
+.qm-empty strong{font-size:14px}
+.qm-empty p{margin:2px 0 0;font-size:12px;color:var(--muted)}
+.qm-detail-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.qm-name{display:flex;align-items:center;gap:10px}
+.qm-name h3{line-height:1.2;font-size:18px}
+.qm-flag{font-size:30px;flex:none}
+.qm-status{font-size:11px;color:#50654d;font-weight:650}
+.qm-status.available{color:#92600f}
+.qm-status.complete{color:#14633a}
+.qm-fraction{text-align:right;white-space:nowrap}
+.qm-fraction strong{font-size:22px;display:block;line-height:1.2}
+.qm-fraction span{font-size:11px;color:var(--muted)}
+.qm-detail .progress{margin:12px 0 5px}
+.qm-detail .progress div{background:#427c45}
+.qm-detail-note{display:flex;justify-content:space-between;gap:6px;color:var(--muted);font-size:11px}
+.qm-detail-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.qm-detail-actions .btn{font-size:13px;padding:10px 12px}
+.qm-credit{font-size:10px;color:var(--muted);margin:10px 0 0}
+.qm-credit a{color:var(--green)}
+@media(max-width:650px){.quest-map{padding:13px}.qm-heading h2{font-size:20px}.qm-heading p{font-size:12px}.qm-total strong{font-size:19px}.qm-total{font-size:10px}.qm-frame svg{aspect-ratio:1.55/1}.qm-legend{gap:7px 10px;font-size:10px}.qm-legend i{width:10px;height:10px}.qm-detail{padding:11px}.qm-name h3{font-size:16px}.qm-fraction strong{font-size:19px}.qm-fraction span{font-size:10px}}
